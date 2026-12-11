@@ -1,0 +1,496 @@
+[
+  {
+    "k": 0,
+    "event": "step_taken",
+    "objective": 12502400.625,
+    "target_error_z": 99.0,
+    "q_norm": 500049.0,
+    "common_target_error_z": 99.0,
+    "common_projected_gradient_norm": 5000.239994250275,
+    "common_proposed_latent_step_norm": 33.33548881703943,
+    "q_json": [
+      500049.0
+    ],
+    "z_json": [
+      100.0
+    ],
+    "y_json": [
+      0.0,
+      100.0
+    ],
+    "x_json": [
+      5000.0,
+      100.0
+    ],
+    "jq_sigma_min": 15000.5,
+    "jq_condition": 1.0,
+    "a_rn_json": [
+      -33.33548881703943
+    ],
+    "z_step_norm": 33.33548881703943,
+    "quadratic_ratio": 0.006699776674110863
+  },
+  {
+    "k": 1,
+    "event": "step_taken",
+    "objective": 2469861.4867880456,
+    "target_error_z": 65.66451118296057,
+    "q_norm": 148166.1109769716,
+    "common_target_error_z": 65.66451118296057,
+    "common_projected_gradient_norm": 2222.313512772089,
+    "common_proposed_latent_step_norm": 22.224686920309495,
+    "q_json": [
+      148166.1109769716
+    ],
+    "z_json": [
+      66.66451118296057
+    ],
+    "y_json": [
+      0.0,
+      66.66451118296057
+    ],
+    "x_json": [
+      2222.078525631537,
+      66.66451118296057
+    ],
+    "jq_sigma_min": 6666.735576894611,
+    "jq_condition": 1.0,
+    "a_rn_json": [
+      -22.22468692030949
+    ],
+    "z_step_norm": 22.22468692030949,
+    "quadratic_ratio": 0.010074572541280543
+  },
+  {
+    "k": 2,
+    "event": "step_taken",
+    "objective": 487977.6638414184,
+    "target_error_z": 43.43982426265107,
+    "q_norm": 43903.27950706938,
+    "common_target_error_z": 43.43982426265107,
+    "common_projected_gradient_norm": 987.676461964177,
+    "common_proposed_latent_step_norm": 14.817936916957997,
+    "q_json": [
+      43903.27950706938
+    ],
+    "z_json": [
+      44.43982426265107
+    ],
+    "y_json": [
+      0.0,
+      44.43982426265107
+    ],
+    "x_json": [
+      987.4489902476555,
+      44.43982426265107
+    ],
+    "jq_sigma_min": 2962.8469707429667,
+    "jq_condition": 1.0,
+    "a_rn_json": [
+      -14.817936916957999
+    ],
+    "z_step_norm": 14.817936916957999,
+    "quadratic_ratio": 0.015167784467579817
+  },
+  {
+    "k": 3,
+    "event": "step_taken",
+    "objective": 96431.54220623527,
+    "target_error_z": 28.621887345693075,
+    "q_norm": 13009.76544420117,
+    "common_target_error_z": 28.621887345693075,
+    "common_projected_gradient_norm": 438.9442941714776,
+    "common_proposed_latent_step_norm": 9.88070207654372,
+    "q_json": [
+      13009.76544420117
+    ],
+    "z_json": [
+      29.621887345693075
+    ],
+    "y_json": [
+      0.0,
+      29.621887345693075
+    ],
+    "x_json": [
+      438.72810496046577,
+      29.621887345693075
+    ],
+    "jq_sigma_min": 1316.6843148813973,
+    "jq_condition": 1.0,
+    "a_rn_json": [
+      -9.880702076543722
+    ],
+    "z_step_norm": 9.880702076543722,
+    "quadratic_ratio": 0.022877076156562526
+  },
+  {
+    "k": 4,
+    "event": "step_taken",
+    "objective": 19062.976203416994,
+    "target_error_z": 18.741185269149355,
+    "q_norm": 3855.582637710574,
+    "common_target_error_z": 18.741185269149355,
+    "common_projected_gradient_norm": 195.05644709303945,
+    "common_proposed_latent_step_norm": 6.5899330593416465,
+    "q_json": [
+      3855.582637710574
+    ],
+    "z_json": [
+      19.741185269149355
+    ],
+    "y_json": [
+      0.0,
+      19.741185269149355
+    ],
+    "x_json": [
+      194.85719791543974,
+      19.741185269149355
+    ],
+    "jq_sigma_min": 585.0715937463192,
+    "jq_condition": 1.0,
+    "a_rn_json": [
+      -6.5899330593416465
+    ],
+    "z_step_norm": 6.5899330593416465,
+    "quadratic_ratio": 0.03459608274526094
+  },
+  {
+    "k": 5,
+    "event": "step_taken",
+    "objective": 3769.910404888382,
+    "target_error_z": 12.151252209807708,
+    "q_norm": 1142.8658974109758,
+    "common_target_error_z": 12.151252209807708,
+    "common_projected_gradient_norm": 86.65153750461593,
+    "common_proposed_latent_step_norm": 4.3967685094806725,
+    "q_json": [
+      1142.8658974109758
+    ],
+    "z_json": [
+      13.151252209807708
+    ],
+    "y_json": [
+      0.0,
+      13.151252209807708
+    ],
+    "x_json": [
+      86.47771734298607,
+      13.151252209807708
+    ],
+    "jq_sigma_min": 259.9331520289582,
+    "jq_condition": 1.0,
+    "a_rn_json": [
+      -4.396768509480673
+    ],
+    "z_step_norm": 4.396768509480673,
+    "quadratic_ratio": 0.05251831904953345
+  },
+  {
+    "k": 6,
+    "event": "step_taken",
+    "objective": 745.2608325397692,
+    "target_error_z": 7.754483700327036,
+    "q_norm": 338.8533682140039,
+    "common_target_error_z": 7.754483700327036,
+    "common_projected_gradient_norm": 38.45619302999775,
+    "common_proposed_latent_step_norm": 2.9347742309414357,
+    "q_json": [
+      338.8533682140039
+    ],
+    "z_json": [
+      8.754483700327036
+    ],
+    "y_json": [
+      0.0,
+      8.754483700327036
+    ],
+    "x_json": [
+      38.320492429645874,
+      8.754483700327036
+    ],
+    "jq_sigma_min": 115.46147728893763,
+    "jq_condition": 1.0,
+    "a_rn_json": [
+      -2.9347742309414353
+    ],
+    "z_step_norm": 2.9347742309414353,
+    "quadratic_ratio": 0.08015213314106547
+  },
+  {
+    "k": 7,
+    "event": "step_taken",
+    "objective": 146.66134525156116,
+    "target_error_z": 4.8197094693856,
+    "q_norm": 100.46377801778792,
+    "common_target_error_z": 4.8197094693856,
+    "common_projected_gradient_norm": 17.01334253312803,
+    "common_proposed_latent_step_norm": 1.9582235956783807,
+    "q_json": [
+      100.46377801778792
+    ],
+    "z_json": [
+      5.8197094693856
+    ],
+    "y_json": [
+      0.0,
+      5.8197094693856
+    ],
+    "x_json": [
+      16.934509154028213,
+      5.8197094693856
+    ],
+    "jq_sigma_min": 51.30352746208464,
+    "jq_condition": 1.0,
+    "a_rn_json": [
+      -1.9582235956783804
+    ],
+    "z_step_norm": 1.9582235956783804,
+    "quadratic_ratio": 0.12318274750320274
+  },
+  {
+    "k": 8,
+    "event": "step_taken",
+    "objective": 28.28379523567263,
+    "target_error_z": 2.8614858737072195,
+    "q_norm": 29.720192107607716,
+    "common_target_error_z": 2.8614858737072195,
+    "common_projected_gradient_norm": 7.4507823326674725,
+    "common_proposed_latent_step_norm": 1.2997200922871004,
+    "q_json": [
+      29.720192107607716
+    ],
+    "z_json": [
+      3.8614858737072195
+    ],
+    "y_json": [
+      0.0,
+      3.8614858737072195
+    ],
+    "x_json": [
+      7.455536576420204,
+      3.8614858737072195
+    ],
+    "jq_sigma_min": 22.866609729260613,
+    "jq_condition": 1.0,
+    "a_rn_json": [
+      -1.2997200922871006
+    ],
+    "z_step_norm": 1.2997200922871006,
+    "quadratic_ratio": 0.19073600876330027
+  },
+  {
+    "k": 9,
+    "event": "step_taken",
+    "objective": 5.087432099004258,
+    "target_error_z": 1.5617657814201191,
+    "q_norm": 8.686861204193889,
+    "common_target_error_z": 1.5617657814201191,
+    "common_projected_gradient_norm": 3.158828562660448,
+    "common_proposed_latent_step_norm": 0.8397998704183858,
+    "q_json": [
+      8.686861204193889
+    ],
+    "z_json": [
+      2.561765781420119
+    ],
+    "y_json": [
+      0.0,
+      2.561765781420119
+    ],
+    "x_json": [
+      3.2813219594275167,
+      2.561765781420119
+    ],
+    "jq_sigma_min": 10.34396587828255,
+    "jq_condition": 1.0,
+    "a_rn_json": [
+      -0.8397998704183858
+    ],
+    "z_step_norm": 0.8397998704183858,
+    "quadratic_ratio": 0.2959953481525285
+  },
+  {
+    "k": 10,
+    "event": "step_taken",
+    "objective": 0.7433523583814796,
+    "target_error_z": 0.7219659110017334,
+    "q_norm": 2.413940857160743,
+    "common_target_error_z": 0.7219659110017334,
+    "common_projected_gradient_norm": 1.2122603643928747,
+    "common_proposed_latent_step_norm": 0.487886596318708,
+    "q_json": [
+      2.413940857160743
+    ],
+    "z_json": [
+      1.7219659110017334
+    ],
+    "y_json": [
+      0.0,
+      1.7219659110017334
+    ],
+    "x_json": [
+      1.4825832993260146,
+      1.7219659110017334
+    ],
+    "jq_sigma_min": 4.947749897978044,
+    "jq_condition": 1.0,
+    "a_rn_json": [
+      -0.48788659631870807
+    ],
+    "z_step_norm": 0.48788659631870807,
+    "quadratic_ratio": 0.44908614154279836
+  },
+  {
+    "k": 11,
+    "event": "step_taken",
+    "objective": 0.061581380029090464,
+    "target_error_z": 0.23407931468302534,
+    "q_norm": 0.5567612863502653,
+    "common_target_error_z": 0.23407931468302534,
+    "common_projected_gradient_norm": 0.35052141536929365,
+    "common_proposed_latent_step_norm": 0.19995538037087157,
+    "q_json": [
+      0.5567612863502653
+    ],
+    "z_json": [
+      1.2340793146830253
+    ],
+    "y_json": [
+      0.0,
+      1.2340793146830253
+    ],
+    "x_json": [
+      0.7614758774642627,
+      1.2340793146830253
+    ],
+    "jq_sigma_min": 2.784427632392788,
+    "jq_condition": 1.0,
+    "a_rn_json": [
+      -0.1999553803708716
+    ],
+    "z_step_norm": 0.1999553803708716,
+    "quadratic_ratio": 0.6227776561723215
+  },
+  {
+    "k": 12,
+    "event": "step_taken",
+    "objective": 0.0011844800702410243,
+    "target_error_z": 0.03412393431215377,
+    "q_norm": 0.07001440065011233,
+    "common_target_error_z": 0.03412393431215377,
+    "common_projected_gradient_norm": 0.048670281842686354,
+    "common_proposed_latent_step_norm": 0.03327493282294003,
+    "q_json": [
+      0.07001440065011233
+    ],
+    "z_json": [
+      1.0341239343121538
+    ],
+    "y_json": [
+      0.0,
+      1.0341239343121538
+    ],
+    "x_json": [
+      0.5347061557586239,
+      1.0341239343121538
+    ],
+    "jq_sigma_min": 2.104118467275872,
+    "jq_condition": 1.0,
+    "a_rn_json": [
+      -0.033274932822940105
+    ],
+    "z_step_norm": 0.033274932822940105,
+    "quadratic_ratio": 0.7291053037990005
+  },
+  {
+    "k": 13,
+    "event": "step_taken",
+    "objective": 7.211095752664897e-07,
+    "target_error_z": 0.000849001489213741,
+    "q_norm": 0.0016990844897021248,
+    "common_target_error_z": 0.000849001489213741,
+    "common_projected_gradient_norm": 0.0012009242630754771,
+    "common_proposed_latent_step_norm": 0.0008484612688495208,
+    "q_json": [
+      0.0016990844897021248
+    ],
+    "z_json": [
+      1.0008490014892137
+    ],
+    "y_json": [
+      0.0,
+      1.0008490014892137
+    ],
+    "x_json": [
+      0.5008493618909781,
+      1.0008490014892137
+    ],
+    "jq_sigma_min": 2.0025480856729345,
+    "jq_condition": 1.0,
+    "a_rn_json": [
+      -0.0008484612688494648
+    ],
+    "z_step_norm": 0.0008484612688494648,
+    "quadratic_ratio": 0.7494696442512303
+  },
+  {
+    "k": 14,
+    "event": "step_taken",
+    "objective": 2.9183812072733746e-13,
+    "target_error_z": 5.402203642201897e-07,
+    "q_norm": 1.0804411661618056e-06,
+    "common_target_error_z": 5.402203642201897e-07,
+    "common_projected_gradient_norm": 7.639870689054e-07,
+    "common_proposed_latent_step_norm": 5.402201452842093e-07,
+    "q_json": [
+      1.0804411661618056e-06
+    ],
+    "z_json": [
+      1.0000005402203642
+    ],
+    "y_json": [
+      0.0,
+      1.0000005402203642
+    ],
+    "x_json": [
+      0.5000005402205101,
+      1.0000005402203642
+    ],
+    "jq_sigma_min": 2.0000016206615303,
+    "jq_condition": 1.0,
+    "a_rn_json": [
+      -5.402201453238991e-07
+    ],
+    "z_step_norm": 5.402201453238991e-07,
+    "quadratic_ratio": 0.7501968523947647
+  },
+  {
+    "k": 15,
+    "event": "reached_target",
+    "objective": 4.7932963538265425e-26,
+    "target_error_z": 2.1893598045608087e-13,
+    "q_norm": 4.378719609122097e-13,
+    "common_target_error_z": 2.1893598045608087e-13,
+    "common_projected_gradient_norm": 3.0962223285244047e-13,
+    "common_proposed_latent_step_norm": null,
+    "q_json": [
+      4.378719609122097e-13
+    ],
+    "z_json": [
+      1.000000000000219
+    ],
+    "y_json": [
+      0.0,
+      1.000000000000219
+    ],
+    "x_json": [
+      0.5000000000002189,
+      1.000000000000219
+    ],
+    "jq_sigma_min": null,
+    "jq_condition": null,
+    "a_rn_json": null,
+    "z_step_norm": null,
+    "quadratic_ratio": null
+  }
+]

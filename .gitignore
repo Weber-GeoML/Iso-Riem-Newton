@@ -1,0 +1,13 @@
+/private-fixtures/
+/runs/
+/verification/
+/.venv/
+/.replay-env/
+**/__pycache__/
+**/.ipynb_checkpoints/
+**/.DS_Store
+/src/experiments/banana/build/
+/src/experiments/banana/.cache/
+/src/experiments/river/verification_*/
+/src/experiments/mnist/descent_refinement/reproduced*/
+/src/experiments/mnist/continued_ird/verified_replay/

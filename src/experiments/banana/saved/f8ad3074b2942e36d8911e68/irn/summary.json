@@ -1,0 +1,23 @@
+{
+  "method": "irn",
+  "solver_calls": 1,
+  "freshly_computed": true,
+  "status": "linear_solve_failed",
+  "message": "the full scalar iso-Jacobian is singular or numerically non-invertible",
+  "num_steps": 3,
+  "final_z": -112724.49333510867,
+  "final_x": [
+    6353405698.828479,
+    -112724.49333510867
+  ],
+  "final_objective": 6353518423.821815,
+  "target_criterion": "abs(z-z_star) <= 1e-8",
+  "stationarity_criterion": "abs(F)/sqrt(S) <= 1e-10",
+  "small_step_criterion": "norm(next_z-z) <= 1e-13 at finite proposed endpoint before escape/acceptance",
+  "common_target_error_z": 112725.49333510867,
+  "common_projected_gradient_norm": 1.0000088711471196,
+  "reached_target": false,
+  "stationary_converged": false,
+  "optimization_wall_seconds": 0.0005503338761627674,
+  "roundoff_fallback_count": 0
+}

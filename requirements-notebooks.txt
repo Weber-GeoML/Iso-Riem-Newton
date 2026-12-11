@@ -1,0 +1,4 @@
+jupyterlab==4.4.7
+ipykernel==6.31.0
+nbclient==0.10.2
+nbformat==5.10.4

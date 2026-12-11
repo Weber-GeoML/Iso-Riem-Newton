@@ -1,0 +1,23 @@
+{
+  "method": "irn",
+  "solver_calls": 1,
+  "freshly_computed": true,
+  "status": "reached_target",
+  "message": "IRN target criterion satisfied",
+  "num_steps": 4,
+  "final_z": 1.0000000000000007,
+  "final_x": [
+    0.5000000000000007,
+    1.0000000000000007
+  ],
+  "final_objective": 4.437342591868191e-31,
+  "target_criterion": "abs(z-z_star) <= 1e-8",
+  "stationarity_criterion": "abs(F)/sqrt(S) <= 1e-10",
+  "small_step_criterion": "norm(next_z-z) <= 1e-13 at finite proposed endpoint before escape/acceptance",
+  "common_target_error_z": 6.661338147750939e-16,
+  "common_projected_gradient_norm": 9.42055475210265e-16,
+  "reached_target": true,
+  "stationary_converged": true,
+  "optimization_wall_seconds": 0.0006847919430583715,
+  "roundoff_fallback_count": 0
+}

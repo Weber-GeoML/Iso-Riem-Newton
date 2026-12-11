@@ -1,0 +1,47 @@
+{
+  "passed": true,
+  "root_tolerance": 1e-10,
+  "jacobian_sigma_tolerance": 1e-10,
+  "z_star": [
+    1.0
+  ],
+  "x_star": [
+    0.5,
+    1.0
+  ],
+  "methods": {
+    "rn": {
+      "field": "X_RN = U q",
+      "root_residual_name": "||q(z_star)||_2",
+      "root_residual": 0.0,
+      "root_passed": true,
+      "jacobian": "J_q(z_star) = Dq(z_star)",
+      "jacobian_matrix": [
+        [
+          2.0
+        ]
+      ],
+      "jacobian_sigma_min": 2.0,
+      "jacobian_condition": 1.0,
+      "nonsingular": true,
+      "passed": true
+    },
+    "irn": {
+      "field": "X_IRN = U xi",
+      "root_residual_name": "||U(z_star) xi(z_star)||_2",
+      "root_residual": 0.0,
+      "root_passed": true,
+      "jacobian": "full scalar iso-Jacobian T_z_star",
+      "jacobian_matrix": [
+        [
+          1.0
+        ]
+      ],
+      "jacobian_sigma_min": 1.0,
+      "jacobian_condition": 1.0,
+      "nonsingular": true,
+      "note": "This is J_xi + (S'/(2S)) xi evaluated directly; the ordinary-Jacobian split is not used.",
+      "passed": true
+    }
+  }
+}

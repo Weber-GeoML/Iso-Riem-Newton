@@ -1,0 +1,24 @@
+name: irn-mnist
+channels:
+  - defaults
+  - nodefaults
+dependencies:
+  - python=3.13.9
+  - numpy=2.3.5
+  - blas=1.0=openblas
+  - libopenblas=0.3.34
+  - pandas=2.3.3
+  - matplotlib-base=3.10.6
+  - pillow=12.0.0
+  - freetype=2.13.3
+  - git=2.51.0
+  - pip=26.2.2
+  - pip:
+      - jupyterlab==4.4.7
+      - jupyter_server==2.21.2
+      - ipykernel==6.31.0
+      - nbclient==0.10.2
+      - nbformat==5.10.4
+      - torch==2.7.1
+      - torchvision==0.22.1
+      - nflows==0.14

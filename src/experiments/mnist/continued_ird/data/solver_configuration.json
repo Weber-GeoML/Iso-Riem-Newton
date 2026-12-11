@@ -1,0 +1,163 @@
+{
+  "experiment": "mnist_rank20_denoising",
+  "official_revision": "1aea1b16f28932610761cf62adf0012aa65b3427",
+  "seed": 31,
+  "dtype_reproduction": "float32",
+  "dtype_local_rate": "float64",
+  "device": "cpu",
+  "rank": 20,
+  "batch_size": 128,
+  "validation_batch_position": 0,
+  "noise_std": 0.5,
+  "geometry_sample_count": 128,
+  "num_intervals": 50,
+  "official_baseline": {
+    "step_size": 1.0,
+    "max_iter": 20,
+    "tolerance": 0.002,
+    "projection_ridge": 1e-05
+  },
+  "rd_companion": {
+    "step_size": 1.0,
+    "max_iter": 20,
+    "tolerance": 0.002,
+    "projection_ridge": 1e-05
+  },
+  "armijo": {
+    "c1": 0.0001,
+    "alpha_exponents": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+    ]
+  },
+  "warm_start": {
+    "residual_checkpoints": [
+      0.3,
+      0.1,
+      0.03,
+      0.01,
+      0.003
+    ],
+    "require_two_consecutive_full_pg_steps_for_controller": true,
+    "probe_contraction_factor": 0.8,
+    "max_pg_iter": 100
+  },
+  "newton": {
+    "max_iter": 20,
+    "common_residual_tolerance": 0.002,
+    "local_rate_residual_tolerance": 1e-05,
+    "exact_irn_solver": "projected_nullspace",
+    "split_irn_role": "diagnostic_cross_check"
+  },
+  "part_i": {
+    "switch_residual": 0.3,
+    "convergence_tolerance": 0.002,
+    "max_warm_start_steps": 100,
+    "max_descent_steps": 100,
+    "max_newton_steps": 20,
+    "fixed_step_size": 1.0,
+    "escape_radius": 1000000.0,
+    "default_pairs": [
+      {
+        "descent": "armijo_rd",
+        "newton": "rn"
+      },
+      {
+        "descent": "armijo_ird",
+        "newton": "irn"
+      }
+    ]
+  },
+  "multi_digit": {
+    "source": "seed31_validation_batch",
+    "selection_rule": "first_occurrences_by_batch_position",
+    "pilot_policy": "first_occurrence_per_digit_10",
+    "primary_policy": "first_three_per_digit_30",
+    "digits": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "pilot_occurrences_per_digit": 1,
+    "primary_occurrences_per_digit": 3,
+    "reuse_existing_noise": true,
+    "held_out_test_role": "separate_later_extension"
+  },
+  "study_profile": "mnist_two_pipeline_first_switch_v1",
+  "two_pipeline": {
+    "arm_names": [
+      "armijo_rd+rn",
+      "armijo_ird+irn"
+    ],
+    "active_descent_policies": [
+      "armijo_rd",
+      "armijo_ird"
+    ],
+    "comparison_design": "end_to_end_common_original_inputs_different_warm_starts",
+    "stage_types": [
+      "prefix",
+      "newton"
+    ],
+    "outcomes_per_target": 2,
+    "switch_step_milestones": [
+      20,
+      50,
+      100
+    ],
+    "target_count": 30,
+    "targets_per_digit": 3,
+    "runtime_device": "cpu",
+    "runtime_dtype": "float32",
+    "newton_step_policy": "full_steps",
+    "split_cross_check": false,
+    "standalone_descent_continuations": false,
+    "frozen_manifest_run": "results/mnist/20261003T143809.946413Z_twelve_arm_primary30_ad9dcb71",
+    "irn_solver_mode": "consistent64_retry_v2",
+    "irn_update_map": "iso_exp"
+  },
+  "repair_configuration_version": "mnist_consistent64_endpoint_v2",
+  "iso_exp_settings": {
+    "max_bisections": 1000,
+    "max_doublings": 64,
+    "max_scale": 1000000.0,
+    "num_intervals": 50,
+    "relative_length_tolerance": 0.0001,
+    "scale_tolerance": 1e-06,
+    "speed_tolerance": 0.0,
+    "scalar_search_mode": "residual"
+  },
+  "operator_settings": {
+    "direction_relative_tolerance": 1e-10,
+    "linear_solve_relative_tolerance": 1e-10,
+    "longitudinal_absolute_tolerance": 0.0,
+    "longitudinal_relative_tolerance": 1e-10,
+    "maximum_direction_norm": 1000000.0,
+    "maximum_gram_condition": 10000000000.0,
+    "minimum_rank_tolerance": 0.0,
+    "rank_tolerance_multiplier": 100.0,
+    "stationarity_tolerance": 0.0,
+    "transverse_relative_tolerance": 1e-10
+  }
+}

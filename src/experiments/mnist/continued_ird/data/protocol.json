@@ -1,0 +1,44 @@
+{
+  "version": "paired_saved_switch_wallclock_v1",
+  "arms": [
+    "continued_armijo_ird",
+    "full_step_irn_iso_exp_v2"
+  ],
+  "threshold_rho": 0.002,
+  "wall_cap_seconds_per_arm": 1200,
+  "equal_time_seconds": [
+    30,
+    60,
+    120,
+    300,
+    600,
+    1200
+  ],
+  "newton_update_cap": 20,
+  "ird_update_cap": "100 minus saved prefix accepted updates",
+  "native_dtype": "float32",
+  "IRN_precision_retry": "consistent64_retry_v2; actual retry costs included",
+  "IRD_precision_retry": "none; installed native32 Armijo algorithm",
+  "endpoint_map": "iso_exp for both; fixed50 chords, residual search,1e-4 tolerance",
+  "threads": 1,
+  "interop_threads": 1,
+  "arm_order": "alternating by ordinal, no parallel numerical jobs",
+  "timing": "perf_counter wall from public kernel entry, includes initial reevaluation, all trials, solves, failed work, retries, safety certificates and observation overhead; excludes loading/warmup/persistence/reporting/common64 audit",
+  "equal_time": "last validated accepted state available by checkpoint; zero lookahead/interpolation; terminal states held with failure/success/cap flags",
+  "censoring": "budget caps right-censored; numerical failures separate absorbing operational failures; all30 retained",
+  "time_summary": "all-case success fraction and failure-penalized restricted time score (unsuccessful assigned1200s); conditional successful/paired-success times labeled",
+  "audit": "post-timing common coherent64 reevaluation at fixed saved coordinates; not a new iterate or change in stopping rule",
+  "total_timed_budget_hours": 20,
+  "historical_iso_suffix_hours": 6.568088134756545,
+  "cost_ratio_grid": [
+    1.0,
+    1.25,
+    1.5,
+    2.0
+  ],
+  "residual_ratio_grid": [
+    1.0,
+    0.5,
+    0.1
+  ]
+}

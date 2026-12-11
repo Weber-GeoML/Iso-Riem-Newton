@@ -1,0 +1,170 @@
+[
+  {
+    "k": 0,
+    "event": "step_taken",
+    "objective": 125000249000.625,
+    "target_error_x": 500000.498001002,
+    "irn_field_norm_l2": 500000.248999938,
+    "common_target_error_z": 999.0,
+    "common_projected_gradient_norm": 500000.24899993796,
+    "common_proposed_latent_step_norm": 997.7460097952887,
+    "xi_json": [
+      499.999999000001
+    ],
+    "z_json": [
+      1000.0
+    ],
+    "y_json": [
+      0.0,
+      1000.0
+    ],
+    "x_json": [
+      500000.0,
+      1000.0
+    ],
+    "iso_jacobian": 0.999999501000498,
+    "iso_jacobian_abs": 0.999999501000498,
+    "a_irn_json": [
+      -500.0002484998761
+    ],
+    "lambda": 1.9954910278320312,
+    "ambient_step_norm": 499998.4552652452,
+    "speed_sq": 1000001.0,
+    "speed_sq_derivative": 2000.0,
+    "quadratic_ratio": 1.256501952113547e-06
+  },
+  {
+    "k": 1,
+    "event": "step_taken",
+    "objective": 2.867527024378427,
+    "target_error_x": 2.3947972876126395,
+    "irn_field_norm_l2": 2.3734757664304533,
+    "common_target_error_z": 1.2539902047112719,
+    "common_projected_gradient_norm": 2.3734757664304533,
+    "common_proposed_latent_step_norm": 1.266714596218991,
+    "xi_json": [
+      0.9625341812575436
+    ],
+    "z_json": [
+      2.253990204711272
+    ],
+    "y_json": [
+      0.0,
+      2.253990204711272
+    ],
+    "x_json": [
+      2.540235921467181,
+      2.253990204711272
+    ],
+    "iso_jacobian": 0.9787341018711627,
+    "iso_jacobian_abs": 0.9787341018711627,
+    "a_irn_json": [
+      -0.9834480881143839
+    ],
+    "lambda": 1.2880340218544006,
+    "ambient_step_norm": 2.4122353795572753,
+    "speed_sq": 6.080471842934362,
+    "speed_sq_derivative": 4.507980409422544,
+    "quadratic_ratio": 0.008091866980351001
+  },
+  {
+    "k": 2,
+    "event": "step_taken",
+    "objective": 0.00016088331210297192,
+    "target_error_x": 0.017937854503979674,
+    "irn_field_norm_l2": 0.017937761994824435,
+    "common_target_error_z": 0.01272439150771909,
+    "common_projected_gradient_norm": 0.017937761994824435,
+    "common_proposed_latent_step_norm": 0.012724567707064649,
+    "xi_json": [
+      -0.012764865723706543
+    ],
+    "z_json": [
+      0.9872756084922809
+    ],
+    "y_json": [
+      0.0,
+      0.9872756084922809
+    ],
+    "x_json": [
+      0.48735656356190177,
+      0.9872756084922809
+    ],
+    "iso_jacobian": 0.9999792395853148,
+    "iso_jacobian_abs": 0.9999792395853148,
+    "a_irn_json": [
+      0.012765130733114074
+    ],
+    "lambda": 0.9968223571777344,
+    "ambient_step_norm": 0.017938103686225972,
+    "speed_sq": 1.9747131271238034,
+    "speed_sq_derivative": 1.9745512169845618,
+    "quadratic_ratio": 0.001088253931369998
+  },
+  {
+    "k": 3,
+    "event": "step_taken",
+    "objective": 3.1046212113917256e-14,
+    "target_error_x": 2.4918351516068337e-07,
+    "irn_field_norm_l2": 2.491835151606831e-07,
+    "common_target_error_z": 1.7619934555845873e-07,
+    "common_projected_gradient_norm": 2.491835151606831e-07,
+    "common_proposed_latent_step_norm": 1.7619934566948103e-07,
+    "xi_json": [
+      1.7619933780691522e-07
+    ],
+    "z_json": [
+      1.0000001761993456
+    ],
+    "y_json": [
+      0.0,
+      1.0000001761993456
+    ],
+    "x_json": [
+      0.5000001761993611,
+      1.0000001761993456
+    ],
+    "iso_jacobian": 0.9999999999999962,
+    "iso_jacobian_abs": 0.9999999999999962,
+    "a_irn_json": [
+      -1.7619933780691589e-07
+    ],
+    "lambda": 1.0000000447034836,
+    "ambient_step_norm": 2.4918351531769263e-07,
+    "speed_sq": 2.000000352398722,
+    "speed_sq_derivative": 2.000000352398691,
+    "quadratic_ratio": 0.0035760340697533616
+  },
+  {
+    "k": 4,
+    "event": "reached_target",
+    "objective": 1.232595164407831e-32,
+    "target_error_x": 1.5700924586837752e-16,
+    "irn_field_norm_l2": 1.5700924586837752e-16,
+    "common_target_error_z": 1.1102230246251565e-16,
+    "common_projected_gradient_norm": 1.5700924586837752e-16,
+    "common_proposed_latent_step_norm": null,
+    "xi_json": [
+      -1.1102230246251568e-16
+    ],
+    "z_json": [
+      0.9999999999999999
+    ],
+    "y_json": [
+      0.0,
+      0.9999999999999999
+    ],
+    "x_json": [
+      0.4999999999999999,
+      0.9999999999999999
+    ],
+    "iso_jacobian": null,
+    "iso_jacobian_abs": null,
+    "a_irn_json": null,
+    "lambda": null,
+    "ambient_step_norm": null,
+    "speed_sq": 1.9999999999999998,
+    "speed_sq_derivative": 1.9999999999999998,
+    "quadratic_ratio": null
+  }
+]

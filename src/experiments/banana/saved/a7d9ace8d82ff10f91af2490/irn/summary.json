@@ -1,0 +1,23 @@
+{
+  "method": "irn",
+  "solver_calls": 1,
+  "freshly_computed": true,
+  "status": "escaped",
+  "message": "proposed IRN iterate exceeds the escape radius",
+  "num_steps": 3,
+  "final_z": -6944.370786686016,
+  "final_x": [
+    24112142.81148908,
+    -6944.370786686016
+  ],
+  "final_objective": 24119087.682275765,
+  "target_criterion": "abs(z-z_star) <= 1e-8",
+  "stationarity_criterion": "abs(F)/sqrt(S) <= 1e-10",
+  "small_step_criterion": "norm(next_z-z) <= 1e-13 at finite proposed endpoint before escape/acceptance",
+  "common_target_error_z": 6945.370786686016,
+  "common_projected_gradient_norm": 1.0001439911576706,
+  "reached_target": false,
+  "stationary_converged": false,
+  "optimization_wall_seconds": 0.0007083748932927847,
+  "roundoff_fallback_count": 0
+}

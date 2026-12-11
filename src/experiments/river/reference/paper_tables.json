@@ -1,0 +1,313 @@
+{
+  "river_main_local_coefficients.csv": [
+    {
+      "case": "R1/full-observation",
+      "C_RN": 0.637,
+      "C_IRN": 0,
+      "mean_RN": 2.75,
+      "mean_IRN": 2.125
+    },
+    {
+      "case": "R2/first-target",
+      "C_RN": 0.743,
+      "C_IRN": 0,
+      "mean_RN": 2.75,
+      "mean_IRN": 2.5
+    },
+    {
+      "case": "R2/second-target",
+      "C_RN": 0.6,
+      "C_IRN": 2.182,
+      "mean_RN": 2.75,
+      "mean_IRN": 3.375
+    },
+    {
+      "case": "R3/0.506805",
+      "C_RN": 0,
+      "C_IRN": 0.637,
+      "mean_RN": 2.25,
+      "mean_IRN": 2.75
+    }
+  ],
+  "river_local_coefficients_full.csv": [
+    {
+      "case": "R1/full-observation",
+      "C_RN": 0.637109,
+      "C_IRN": 0,
+      "mean_RN": 2.75,
+      "mean_IRN": 2.125
+    },
+    {
+      "case": "R2/first-target",
+      "C_RN": -0.742628,
+      "C_IRN": 0,
+      "mean_RN": 2.75,
+      "mean_IRN": 2.5
+    },
+    {
+      "case": "R2/second-target",
+      "C_RN": -0.6,
+      "C_IRN": 2.182307,
+      "mean_RN": 2.75,
+      "mean_IRN": 3.375
+    },
+    {
+      "case": "R3/0",
+      "C_RN": -0.75,
+      "C_IRN": -1.387109,
+      "mean_RN": 2.75,
+      "mean_IRN": 3.125
+    },
+    {
+      "case": "R3/0.506805",
+      "C_RN": 0,
+      "C_IRN": -0.637109,
+      "mean_RN": 2.25,
+      "mean_IRN": 2.75
+    },
+    {
+      "case": "R3/0.745425",
+      "C_RN": 0.318554,
+      "C_IRN": -0.318554,
+      "mean_RN": 2.5,
+      "mean_IRN": 2.5
+    },
+    {
+      "case": "R3/0.8",
+      "C_RN": 0.388626,
+      "C_IRN": -0.248483,
+      "mean_RN": 2.625,
+      "mean_IRN": 2.5
+    },
+    {
+      "case": "R3/1",
+      "C_RN": 0.637109,
+      "C_IRN": 0,
+      "mean_RN": 2.75,
+      "mean_IRN": 2.125
+    }
+  ],
+  "river_supplementary_recovery.csv": [
+    {
+      "case": "R1/distant",
+      "starts": 9,
+      "target_RN": 4,
+      "target_IRN": 6,
+      "stationary_RN": 8,
+      "stationary_IRN": 9,
+      "both": 4,
+      "RN_only": 0,
+      "IRN_only": 2,
+      "neither": 3
+    },
+    {
+      "case": "R2/near",
+      "starts": 16,
+      "target_RN": 16,
+      "target_IRN": 16,
+      "stationary_RN": 16,
+      "stationary_IRN": 16,
+      "both": 16,
+      "RN_only": 0,
+      "IRN_only": 0,
+      "neither": 0
+    },
+    {
+      "case": "R3/distant/all",
+      "starts": 54,
+      "target_RN": 26,
+      "target_IRN": 42,
+      "stationary_RN": 36,
+      "stationary_IRN": 50,
+      "both": 26,
+      "RN_only": 0,
+      "IRN_only": 16,
+      "neither": 12
+    },
+    {
+      "case": "R3/distant/0",
+      "starts": 9,
+      "target_RN": 3,
+      "target_IRN": 8,
+      "stationary_RN": 3,
+      "stationary_IRN": 8,
+      "both": 3,
+      "RN_only": 0,
+      "IRN_only": 5,
+      "neither": 1
+    },
+    {
+      "case": "R3/distant/0.506805",
+      "starts": 9,
+      "target_RN": 5,
+      "target_IRN": 9,
+      "stationary_RN": 5,
+      "stationary_IRN": 9,
+      "both": 5,
+      "RN_only": 0,
+      "IRN_only": 4,
+      "neither": 0
+    },
+    {
+      "case": "R3/distant/0.745425",
+      "starts": 9,
+      "target_RN": 5,
+      "target_IRN": 7,
+      "stationary_RN": 5,
+      "stationary_IRN": 7,
+      "both": 5,
+      "RN_only": 0,
+      "IRN_only": 2,
+      "neither": 2
+    },
+    {
+      "case": "R3/distant/0.8",
+      "starts": 9,
+      "target_RN": 5,
+      "target_IRN": 7,
+      "stationary_RN": 7,
+      "stationary_IRN": 8,
+      "both": 5,
+      "RN_only": 0,
+      "IRN_only": 2,
+      "neither": 2
+    },
+    {
+      "case": "R3/distant/1",
+      "starts": 9,
+      "target_RN": 4,
+      "target_IRN": 6,
+      "stationary_RN": 8,
+      "stationary_IRN": 9,
+      "both": 4,
+      "RN_only": 0,
+      "IRN_only": 2,
+      "neither": 3
+    },
+    {
+      "case": "R3/distant/1.5",
+      "starts": 9,
+      "target_RN": 4,
+      "target_IRN": 5,
+      "stationary_RN": 8,
+      "stationary_IRN": 9,
+      "both": 4,
+      "RN_only": 0,
+      "IRN_only": 1,
+      "neither": 4
+    },
+    {
+      "case": "R4/all",
+      "starts": 560,
+      "target_RN": 241,
+      "target_IRN": 471,
+      "stationary_RN": 321,
+      "stationary_IRN": 513,
+      "both": 234,
+      "RN_only": 7,
+      "IRN_only": 237,
+      "neither": 82
+    },
+    {
+      "case": "R4/0",
+      "starts": 140,
+      "target_RN": 46,
+      "target_IRN": 123,
+      "stationary_RN": 46,
+      "stationary_IRN": 123,
+      "both": 45,
+      "RN_only": 1,
+      "IRN_only": 78,
+      "neither": 16
+    },
+    {
+      "case": "R4/0.506805",
+      "starts": 140,
+      "target_RN": 78,
+      "target_IRN": 130,
+      "stationary_RN": 78,
+      "stationary_IRN": 130,
+      "both": 74,
+      "RN_only": 4,
+      "IRN_only": 56,
+      "neither": 6
+    },
+    {
+      "case": "R4/0.745425",
+      "starts": 140,
+      "target_RN": 67,
+      "target_IRN": 125,
+      "stationary_RN": 67,
+      "stationary_IRN": 125,
+      "both": 65,
+      "RN_only": 2,
+      "IRN_only": 60,
+      "neither": 13
+    },
+    {
+      "case": "R4/1",
+      "starts": 140,
+      "target_RN": 50,
+      "target_IRN": 93,
+      "stationary_RN": 130,
+      "stationary_IRN": 135,
+      "both": 50,
+      "RN_only": 0,
+      "IRN_only": 43,
+      "neither": 47
+    },
+    {
+      "case": "R5a/main",
+      "starts": 3087,
+      "target_RN": 873,
+      "target_IRN": 2668,
+      "stationary_RN": 873,
+      "stationary_IRN": 2668,
+      "both": 866,
+      "RN_only": 7,
+      "IRN_only": 1802,
+      "neither": 412
+    },
+    {
+      "case": "R5b/main",
+      "starts": 3087,
+      "target_RN": 884,
+      "target_IRN": 1547,
+      "stationary_RN": 2813,
+      "stationary_IRN": 3031,
+      "both": 857,
+      "RN_only": 27,
+      "IRN_only": 690,
+      "neither": 1513
+    }
+  ],
+  "river_r5_summary.csv": [
+    {
+      "case": "R5a",
+      "outcome": "target/stationary",
+      "starts": 3087,
+      "RN": 873,
+      "IRN": 2668,
+      "percent_RN": 28.3,
+      "percent_IRN": 86.4
+    },
+    {
+      "case": "R5b",
+      "outcome": "target",
+      "starts": 3087,
+      "RN": 884,
+      "IRN": 1547,
+      "percent_RN": 28.6,
+      "percent_IRN": 50.1
+    },
+    {
+      "case": "R5b",
+      "outcome": "stationary",
+      "starts": 3087,
+      "RN": 2813,
+      "IRN": 3031,
+      "percent_RN": 91.1,
+      "percent_IRN": 98.2
+    }
+  ]
+}

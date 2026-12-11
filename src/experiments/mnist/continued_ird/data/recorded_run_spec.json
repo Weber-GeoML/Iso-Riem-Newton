@@ -1,0 +1,11 @@
+{
+  "scope": "fresh_missing_IRD_only_historical_IRN_reuse",
+  "driver_sha256": "e2da429ed39f84b1c4e7ac336149b74e112d299ee879650de8704014d68b7520",
+  "original_kernel_observer_sha256": "ba77f98e13abb41ec469139ca75f8a2739c90a916bf5eba9f83e7c123c7869a9",
+  "saved_irn_helper_sha256": "24d47e6ddd88a81a813d83566399e09f47e42d3f32680e2b59d0ddd3d9fb71df",
+  "summary_helper_sha256": "12f3da3ed8005b1d505493e9d56754aead9ac673682a1710aa0058b85538638f",
+  "input_manifest_sha256": "d035753d27364c744574ef913b63ac1a2e025841900555e30f7fe24dfac48c43",
+  "original_protocol_sha256": "1c430c318c577277c08abd2e88d6be75b456e778f5e241eb9ff16a4466b75151",
+  "wall_seconds_per_IRD": 1200,
+  "new_IRN_runs_allowed": 0
+}

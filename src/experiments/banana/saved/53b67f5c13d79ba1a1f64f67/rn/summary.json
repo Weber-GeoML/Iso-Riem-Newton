@@ -1,0 +1,23 @@
+{
+  "method": "rn",
+  "solver_calls": 1,
+  "freshly_computed": true,
+  "status": "reached_target",
+  "message": "RN target criterion satisfied",
+  "num_steps": 15,
+  "final_z": 1.000000000000219,
+  "final_x": [
+    0.5000000000002189,
+    1.000000000000219
+  ],
+  "final_objective": 4.7932963538265425e-26,
+  "target_criterion": "abs(z-z_star) <= 1e-8",
+  "stationarity_criterion": "abs(F)/sqrt(S) <= 1e-10",
+  "small_step_criterion": "norm(next_z-z) <= 1e-13 at finite proposed endpoint before escape/acceptance",
+  "common_target_error_z": 2.1893598045608087e-13,
+  "common_projected_gradient_norm": 3.0962223285244047e-13,
+  "reached_target": true,
+  "stationary_converged": true,
+  "optimization_wall_seconds": 0.0007677089888602495,
+  "roundoff_fallback_count": 0
+}

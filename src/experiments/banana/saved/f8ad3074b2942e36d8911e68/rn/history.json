@@ -1,0 +1,62 @@
+[
+  {
+    "k": 0,
+    "event": "step_taken",
+    "objective": 180.5,
+    "target_error_z": 19.0,
+    "q_norm": 19.0,
+    "common_target_error_z": 19.0,
+    "common_projected_gradient_norm": 0.9488147219339523,
+    "common_proposed_latent_step_norm": 19.0,
+    "q_json": [
+      19.0
+    ],
+    "z_json": [
+      20.0
+    ],
+    "y_json": [
+      0.0,
+      20.0
+    ],
+    "x_json": [
+      200.0,
+      20.0
+    ],
+    "jq_sigma_min": 1.0,
+    "jq_condition": 1.0,
+    "a_rn_json": [
+      -19.0
+    ],
+    "z_step_norm": 19.0,
+    "quadratic_ratio": 0.0
+  },
+  {
+    "k": 1,
+    "event": "reached_target",
+    "objective": 0.0,
+    "target_error_z": 0.0,
+    "q_norm": 0.0,
+    "common_target_error_z": 0.0,
+    "common_projected_gradient_norm": 0.0,
+    "common_proposed_latent_step_norm": null,
+    "q_json": [
+      0.0
+    ],
+    "z_json": [
+      1.0
+    ],
+    "y_json": [
+      0.0,
+      1.0
+    ],
+    "x_json": [
+      0.5,
+      1.0
+    ],
+    "jq_sigma_min": null,
+    "jq_condition": null,
+    "a_rn_json": null,
+    "z_step_norm": null,
+    "quadratic_ratio": null
+  }
+]

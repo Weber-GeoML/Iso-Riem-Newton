@@ -1,0 +1,50 @@
+{
+  "format": "MNIST rank-20 chart, v1",
+  "file": "mnist-rank20-chart.f32",
+  "bytes": 65856,
+  "sha256": "d1c30bd6930f53d3c8a9b8019a4eb7e9fe0fab0de220d19bac1d9d5eba44217d",
+  "encoding": "little-endian IEEE 754 float32",
+  "ambient_shape": [
+    1,
+    28,
+    28
+  ],
+  "tensors": {
+    "B": {
+      "offset": 0,
+      "bytes": 62720,
+      "shape": [
+        784,
+        20
+      ],
+      "stride": [
+        1,
+        784
+      ],
+      "order": "F",
+      "storage_sha256": "7f4380d34d08bb13c51f260b9b3f83811e62854616d3220d3d06cd5d64b63d45",
+      "logical_sha256": "d2598911c65eedd631f85a1699a2f43ecc3def534f5e1046789bf8b526ed29ca"
+    },
+    "y0": {
+      "offset": 62720,
+      "bytes": 3136,
+      "shape": [
+        784
+      ],
+      "stride": [
+        1
+      ],
+      "order": "C",
+      "storage_sha256": "5230cdba6d1c7ce43482b9da6539a4a83936af55ca8348c8c4c7db7f46ff35de",
+      "logical_sha256": "5230cdba6d1c7ce43482b9da6539a4a83936af55ca8348c8c4c7db7f46ff35de"
+    }
+  },
+  "upstream": {
+    "repository": "https://github.com/Weber-GeoML/Iso-Riem-Opt",
+    "commit": "1aea1b16f28932610761cf62adf0012aa65b3427",
+    "checkpoint": "models/mnist_28x28/model.pth",
+    "checkpoint_sha256": "c932c6159bf59c09e44bc60718d04581312fce9d39b4ca140ec42ffe2e949871"
+  },
+  "source_cache_sha256": "ca943efddffd696a22e94e7db4bbcb31c380e62b2d5860f33d99a29a454a2915",
+  "runtime_identity_sha256": "71f8a4c45b66d2a0dc7260285f830c3bb1de1a1085c589f2f23a635c1cd6511a"
+}

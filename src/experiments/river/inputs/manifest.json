@@ -1,0 +1,17 @@
+{
+ "description": "Configuration-only inputs for fresh River calculations",
+ "protocols": {
+  "r1-r4": {
+   "file": "r1-r4.json.gz",
+   "sha256": "194df98273e1d391b2fa781ecda84bdc17eaf4f28165f6ee3385be721510159c",
+   "paired_cases": 655,
+   "original_manifest_sha256": "8f7a50e510d4d5146354f3a17101f60706918651622e85cf5ec22e6c4bc402b1"
+  },
+  "r5": {
+   "file": "r5.json.gz",
+   "sha256": "36c708b94fb7a74396c3a11989f38c321d9e1129df4739cf1a53a5d48e690ad5",
+   "paired_cases": 6633,
+   "original_manifest_sha256": "60f59ed9a0ec0d6f960eaf291b7fdd5d8bc714e3f0e997d2082458ed8a9193bb"
+  }
+ }
+}

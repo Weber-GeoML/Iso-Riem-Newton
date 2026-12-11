@@ -1,0 +1,17 @@
+{
+  "schema": "irn_mnist_public_inputs_v1",
+  "upstream_commit": "1aea1b16f28932610761cf62adf0012aa65b3427",
+  "target_count": 30,
+  "selection_sha256": "cf1f75d3f3e1d7441f5a9499720fa1a68c4e7d567caba67d2f99413ddb4b7ef5",
+  "initial_coordinate": {
+    "shape": [
+      20
+    ],
+    "dtype": "float32",
+    "sha256": "5b6fb58e61fa475939767d68a446f97f1bff02c0e5935a3ea8bb51e6515783d8"
+  },
+  "training_files_sha256": {
+    "MNIST/raw/train-images-idx3-ubyte": "ba891046e6505d7aadcbbe25680a0738ad16aec93bde7f9b65e87a2fc25776db",
+    "MNIST/raw/train-labels-idx1-ubyte": "65a50cbbf4e906d70832878ad85ccda5333a97f0f4c3dd2ef09a8a9eef7101c5"
+  }
+}

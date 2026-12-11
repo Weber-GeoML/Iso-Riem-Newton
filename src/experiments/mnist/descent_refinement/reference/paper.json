@@ -1,0 +1,233 @@
+{
+  "cases": {
+    "digit0": {
+      "archived_full_history": "archive/history-reference/002_seed31-val-p050-i41126-d0-o3_residuals.png",
+      "label": "fig:mnist-capped-digit-zero",
+      "ordinal": 2,
+      "panels": {
+        "baseline.png": {
+          "file_sha256": "95b1298001a43410672691c8baa335ebf2ec732e35708f02269ce511df11960f",
+          "mode": "L",
+          "pixel_sha256": "cab8d89e8555513f8a1c7a35301dbcb38696ff822a9d6d156bea9560963186c2",
+          "size": [
+            560,
+            560
+          ]
+        },
+        "clean.png": {
+          "file_sha256": "ec8a6785c154218e688f7cfff8e60d7774b851eab27767116457453cc2550b2f",
+          "mode": "L",
+          "pixel_sha256": "95068d72314baef6fd70f692709a878a80337f4f16a37384722dbcaa86dbc407",
+          "size": [
+            560,
+            560
+          ]
+        },
+        "exp-irn.png": {
+          "file_sha256": "4f2c147fd952858ac2788d041398b8455ff594e574b72434d90dd79450c8cf69",
+          "mode": "L",
+          "pixel_sha256": "f1344a688d8ecbe98a06144bc827f3c74510044ecc5584d442aa43dc08e9fd42",
+          "size": [
+            560,
+            560
+          ]
+        },
+        "full-history.png": {
+          "file_sha256": "88443b0214a81a1b4ca077dd7414c5bd7deafa478f08475e27b78c33927dc1f2",
+          "mode": "RGBA",
+          "pixel_sha256": "0051200637cf99414efa5d7f8787b332412e25b9786641a727dfed3767383fec",
+          "size": [
+            1017,
+            500
+          ]
+        },
+        "iso-irn.png": {
+          "file_sha256": "ebb78c8dfb82a1520c92cac4849dbb9f14ca9cdec6f0c04f49e25af309e03e8a",
+          "mode": "L",
+          "pixel_sha256": "2fe1d7f7c36272149cd04b021d6db9571fcc11fd2c203196c629816818df9ca3",
+          "size": [
+            560,
+            560
+          ]
+        },
+        "newton-refinement.png": {
+          "file_sha256": "7dafb4978540df732d03c5151c40880aee59360245a543c83cb64b3c0ef4d4dc",
+          "mode": "RGBA",
+          "pixel_sha256": "2d48f03a5f372ba635d808693ac6fb2e7f746413031bf8046d140fcbd23f5a20",
+          "size": [
+            1017,
+            500
+          ]
+        },
+        "noisy.png": {
+          "file_sha256": "e70f330cd0fc645204c9758dbd0111c5b5f7fad4eafe44ff71c36a8e97e54d9b",
+          "mode": "L",
+          "pixel_sha256": "9723211745a71dc0355c6f548a9a34528eb50245ea3e2831e0d72561ec074d06",
+          "size": [
+            560,
+            560
+          ]
+        }
+      },
+      "target_id": "seed31-val-p050-i41126-d0-o3"
+    },
+    "digit1": {
+      "archived_full_history": "archive/history-reference/004_seed31-val-p003-i33433-d1-o2_residuals.png",
+      "label": "fig:mnist-digit-one",
+      "ordinal": 4,
+      "panels": {
+        "baseline.png": {
+          "file_sha256": "4316ec86c9173620ee693be2b6c72e467aa22c8a309c5e41228197dde9c72f55",
+          "mode": "L",
+          "pixel_sha256": "ac1b7bceacf1d540ca8dbea881cb48c96a166b59a0b11868d720d6db89cdcc1d",
+          "size": [
+            560,
+            560
+          ]
+        },
+        "clean.png": {
+          "file_sha256": "ba08b08f024f1dbf6b78acb6c71c5a229db25a2d4a1fc7d6361130c350e2f0fd",
+          "mode": "L",
+          "pixel_sha256": "b204380845c68e05c9dd593bab35a2f9c7b588e652a0855aa43593aa1963eeb2",
+          "size": [
+            560,
+            560
+          ]
+        },
+        "exp-irn.png": {
+          "file_sha256": "a1d35624d82a4ef7b1f667b2bcbb95705055d205341bbc74f528db3e7908ab7f",
+          "mode": "L",
+          "pixel_sha256": "c1cc0a9860749d41e19e65e68c5bdeac18977cd2346a51e9fe8ae2730cef0528",
+          "size": [
+            560,
+            560
+          ]
+        },
+        "full-history.png": {
+          "file_sha256": "fc40c3c373630d59b7e1d35196f070f8e95682edf7648b0180811ca42356a79d",
+          "mode": "RGBA",
+          "pixel_sha256": "23ef92ad4ab38467221deff1dc0331452e2704ccb6b6f315be8f70e67eb534ab",
+          "size": [
+            1017,
+            500
+          ]
+        },
+        "iso-irn.png": {
+          "file_sha256": "a1d35624d82a4ef7b1f667b2bcbb95705055d205341bbc74f528db3e7908ab7f",
+          "mode": "L",
+          "pixel_sha256": "c1cc0a9860749d41e19e65e68c5bdeac18977cd2346a51e9fe8ae2730cef0528",
+          "size": [
+            560,
+            560
+          ]
+        },
+        "newton-refinement.png": {
+          "file_sha256": "0665a72706b7e76f2f1cc57b4517f7d08322c2f1b6c32df89d59a09d8d96f478",
+          "mode": "RGBA",
+          "pixel_sha256": "88503c23c5fa6bae4f879dd5bdac4e9c4cc9bd2a2c429a038ed51541effcef55",
+          "size": [
+            1017,
+            500
+          ]
+        },
+        "noisy.png": {
+          "file_sha256": "3231fade9accabbb41e71890e0b4268c73b5808a02af2a2394db0040f012aa7c",
+          "mode": "L",
+          "pixel_sha256": "9356fb5b52af01a0a01d18b46c75d6b12575f0e55a4e1e2fe0e1599a83550c6f",
+          "size": [
+            560,
+            560
+          ]
+        }
+      },
+      "target_id": "seed31-val-p003-i33433-d1-o2"
+    },
+    "digit8": {
+      "archived_full_history": "archive/history-reference/026_seed31-val-p024-i03517-d8-o3_residuals.png",
+      "label": "fig:mnist-digit-eight",
+      "ordinal": 26,
+      "panels": {
+        "baseline.png": {
+          "file_sha256": "398f207492a8ff2d40844c1ac12d7e0565dd715134994c9e45e841eb716ff156",
+          "mode": "L",
+          "pixel_sha256": "9b2d6176fe9bc121b48dd82a99d782cd3c95e4be1214df2a73f6f5d69180fdca",
+          "size": [
+            560,
+            560
+          ]
+        },
+        "clean.png": {
+          "file_sha256": "efdebde4851a3b70ea7f1ccb56000c5a0511f60a42cd0f77a9d6d107ebf0708b",
+          "mode": "L",
+          "pixel_sha256": "04aea1e7906ade0af1f9a2eed3aebdec41ace9744920d685464bb2ec66ae863e",
+          "size": [
+            560,
+            560
+          ]
+        },
+        "exp-irn.png": {
+          "file_sha256": "88cd4873f1ef52aed93be23b90719bce29c4d0267b6bcb63999a66b8564c6716",
+          "mode": "L",
+          "pixel_sha256": "f34eb220468ab9f1c31ebfe71994618b7d9e6b51820e7e9c400b62f78f37e7fe",
+          "size": [
+            560,
+            560
+          ]
+        },
+        "full-history.png": {
+          "file_sha256": "e41ed8bcde84f29226dcc25fab6fa980a915580daf19dabcfef248759b7b1bc5",
+          "mode": "RGBA",
+          "pixel_sha256": "efc5e1b5c81806be53d4830ebd7b4ab8ae9a2bf93d22dc467aeaf539b64b9a0f",
+          "size": [
+            1017,
+            500
+          ]
+        },
+        "iso-irn.png": {
+          "file_sha256": "88cd4873f1ef52aed93be23b90719bce29c4d0267b6bcb63999a66b8564c6716",
+          "mode": "L",
+          "pixel_sha256": "f34eb220468ab9f1c31ebfe71994618b7d9e6b51820e7e9c400b62f78f37e7fe",
+          "size": [
+            560,
+            560
+          ]
+        },
+        "newton-refinement.png": {
+          "file_sha256": "388a896e8d2a61aa2d23a95696e9d1d1fee39183cf2dc3a253f4e554d4849d60",
+          "mode": "RGBA",
+          "pixel_sha256": "a1435b455e5c35ea727fde77149de8c79de7ddce6e3d7bdd7b09392d0eb99eaf",
+          "size": [
+            1017,
+            500
+          ]
+        },
+        "noisy.png": {
+          "file_sha256": "f84ed18dac3f247a45d824efc837f2a326b8bad1460cb7a857a9ea8171d479e1",
+          "mode": "L",
+          "pixel_sha256": "b8e632efc9f62393893e18c0efaa7058632e2cec1fb011ec4037f105dcd849cb",
+          "size": [
+            560,
+            560
+          ]
+        }
+      },
+      "target_id": "seed31-val-p024-i03517-d8-o3"
+    }
+  },
+  "paper_sha256": "3cd6f7cee17ad9e010b17ed4ab202b7477656e8cecd03dba55a460f165be549c",
+  "table_rows": {
+    "tab:mnist-algorithm-settings": [
+      "Update budgets & $100$, $20$ & Accepted descent and Newton updates, respectively. \\\\",
+      "Armijo settings & $c_1=10^{-4}$ & Try $1,2^{-1},\\ldots,2^{-16}$ in order. \\\\",
+      "Newton step size & $1$ & Full updates without a line search. \\\\",
+      "IRN direction solver & Projected nullspace & Solve the iso-Newton equation. \\\\",
+      "Safety bounds & $10^{10}$, $10^6$, $10^6$ & Maximum Gram condition number, IRN direction norm, and escape radius. \\\\",
+      "Arithmetic & CPU, float32 & Eligible IRN retries and subsequent updates use float64. \\\\"
+    ],
+    "tab:mnist-overview": [
+      "RD + RN & $6/30$ & $2.49\\times10^{-4}$ & $146.23$ & $0.3775$ \\\\",
+      "IRD + Iso-Exp IRN & $23/30$ & $5.56\\times10^{-4}$ & $133.72$ & $0.3371$ \\\\",
+      "IRD + Exp-IRN & $25/30$ & $3.87\\times10^{-4}$ & $133.41$ & $0.3187$ \\\\"
+    ]
+  }
+}

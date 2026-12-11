@@ -1,0 +1,835 @@
+{
+  "version": 1,
+  "adopted_manifest_sha256": "86ac35c8e37c815667c105ff12a5be1dcc805375780467310a2101576973597a",
+  "adopted_fallback_file_sha256": "ab3d86b9e1415b7afa82086dca5b3adc0f6fd2e1f0b5d1dbaeae963cc171b634",
+  "release_fallback_sha256": "bea78597b44acc74c85dfeb45e5d1ac556d3bafd80b3dc93d92e3649c609d274",
+  "frozen_source_sha256": {
+    "irn_experiments/slanted_banana_arc.py": "5ddb69dc5f6d06a3ee34a6d4a4c57283ebbfc26b98b8390e4c52453f7668f6d3",
+    "irn_experiments/plotting.py": "c533620d7fed615b3e6464fb46a0dcfeb0da0402372f2ccb0c36af021b35c1f0",
+    "irn_experiments/__init__.py": "9698fdfe365cdbe50263fb77f01a9e69c88535fc475d68ee139d7c5439590c8a",
+    "irn_experiments/solvers.py": "689e7f126494b654aadc80ab4e33c025b14ab63210783daf0a76186841030ae9",
+    "irn_experiments/inspection.py": "b9d6713cff0efb9c8ff87eb13b9a20b326639c7110b484ad2c206059a5dc8993",
+    "irn_experiments/experiment.py": "b2b273cbe36ff92dac56e48f8da06a59ac9b4ad12f3b92399a79a5b5c491eb51",
+    "irn_experiments/problem.py": "6eb5ea3c1152f09ddafe54af1814a6d8cc561e0aa90f5e011690125f61c731ef",
+    "irn_experiments/banana_isoexp_diagnostic.py": "26d2633ac78b338b39e1d17a8043a71ab322253204b24234ba9f5f440ad33e47",
+    "irn_experiments/geometry.py": "8b1773333f342bad918adeeb795a63d47ced21e10e80094b75e90fe03dd1dab4",
+    "irn_experiments/storage.py": "ce3f5e9df150064e672baafce0e60c5b8dd33bc27f154e955d7debc930d7c193",
+    "irn_experiments/diffeomorphisms.py": "05be84c83bbd4e1d34e0d27d100cf2a260fd8c0085a915f2a2f1e98f14371859",
+    "irn_experiments/validation.py": "b3b9c8a1012b04dbbcae76231b80e0a995f9fbead7df5a75e6e31a9e439a0e7e"
+  },
+  "evidence_sha256": {
+    "saved/6b2ea74a85d86b9a3e845b6d/rn/arrays.npz": "4e1b7602abd3bd8c6015f3a7995c5bfd0deb43e0f2ddb9c8389530ed46cdeb7b",
+    "saved/6b2ea74a85d86b9a3e845b6d/rn/history.json": "0e9817a97a456934ed0e8fd65a31f4c38207ca497e9e8c358e9b6f4bc8deb15d",
+    "saved/6b2ea74a85d86b9a3e845b6d/rn/summary.json": "1a8c03935766fa5fa77a347f3e5842c25d5bf7e8f51501a97cca58c59c453d26",
+    "saved/6b2ea74a85d86b9a3e845b6d/irn/arrays.npz": "2cdc4c6121545296337d02e1c0922bccf2c79f26dfc1a538115616b3dc5cba2e",
+    "saved/6b2ea74a85d86b9a3e845b6d/irn/history.json": "6827c247964077dbe8e3144c88ba3133d39049f3ef6794da5138bff9e7dcc806",
+    "saved/6b2ea74a85d86b9a3e845b6d/irn/summary.json": "8ca8f05ada86781231e5e3fddc3ae58e3905f23066afd84dbd32b22df6c55624",
+    "saved/6b2ea74a85d86b9a3e845b6d/irn/iso_exp_calls.json": "ac92a37cb65308bb9765a41dd92769604cd8db64dade8a72117cd812875f6f1d",
+    "saved/6b2ea74a85d86b9a3e845b6d/validation.json": "c9a19b3064eb374284a3af5b2773348e51b78080a75acd7af81235b5cbf96a11",
+    "saved/53b67f5c13d79ba1a1f64f67/rn/arrays.npz": "7baeb464f45f7cdd04c64735199b04043e4abf213bef51c3b24a7830657ab2f1",
+    "saved/53b67f5c13d79ba1a1f64f67/rn/history.json": "3bdff5ed94fe0656187e289204018086553e933db44fc0dd722db9c87d2c3962",
+    "saved/53b67f5c13d79ba1a1f64f67/rn/summary.json": "8d9f7ad7154ef5f812909f52716f86c2ed39b1311da266264d130525fe91c13b",
+    "saved/53b67f5c13d79ba1a1f64f67/irn/arrays.npz": "94991064c475887c23c24c8ecc88b76fdbe2b09db536b82323276f4d3f4afe2e",
+    "saved/53b67f5c13d79ba1a1f64f67/irn/history.json": "77583060b6050d17215732ef7fb47e206402b062dec49b48a8994813f6013da5",
+    "saved/53b67f5c13d79ba1a1f64f67/irn/summary.json": "188586e1cae5d3b726fecadba77e8f9026b6b072cd1208fb39ede7c419932fa0",
+    "saved/53b67f5c13d79ba1a1f64f67/irn/iso_exp_calls.json": "722e82b352a0e4291c063515eaa116154def71a3e1afb61a47003e75d3d610e1",
+    "saved/53b67f5c13d79ba1a1f64f67/validation.json": "c9a19b3064eb374284a3af5b2773348e51b78080a75acd7af81235b5cbf96a11",
+    "saved/ba4139a410091ab1e5ef6b35/rn/arrays.npz": "9cd64b39d26872d718f1ee217a5f87546b9f847cb49dbd704c52f1c7fb822f3a",
+    "saved/ba4139a410091ab1e5ef6b35/rn/history.json": "e89d1d44e556b8835e712ea5d2fbac7f88da56711696e311d3489fe93348f5b3",
+    "saved/ba4139a410091ab1e5ef6b35/rn/summary.json": "bf4b52e304618e3b5614f0c9d801b1bbd46d1ebbd13d7fac2ef1bce836e51e3c",
+    "saved/ba4139a410091ab1e5ef6b35/irn/arrays.npz": "ae44cdce5fdd126d9fc16590e603fab49b1cc7e2b6b39b2910833db3718f69c5",
+    "saved/ba4139a410091ab1e5ef6b35/irn/history.json": "e43d4a239929800280bd6e303204133f7ca4c666f89c6973f6b5ba4722818b92",
+    "saved/ba4139a410091ab1e5ef6b35/irn/summary.json": "144d1971ef3b8bcdcadd01844af6e434b2efc599fb9cd01ea2cd15eba6c84e82",
+    "saved/ba4139a410091ab1e5ef6b35/irn/iso_exp_calls.json": "14269ad834793f5c7a51dda2abc6a75203aeb462e79c2df93a7b79be637ae423",
+    "saved/ba4139a410091ab1e5ef6b35/validation.json": "c9a19b3064eb374284a3af5b2773348e51b78080a75acd7af81235b5cbf96a11",
+    "saved/9326ccd089c5beeb4efda68f/rn/arrays.npz": "84299395b968d1b8a95eba7f6a2aecee930b3f807693b1d9c6dfefd6824fa48f",
+    "saved/9326ccd089c5beeb4efda68f/rn/history.json": "661033f9165dd5154bd44b512f6bad0fabbd5a3011edc269b69b81b0700eb567",
+    "saved/9326ccd089c5beeb4efda68f/rn/summary.json": "c51c764f78ecb2c94ae6f75f0b9c96ef7b262d629bfc414b0b4aa50755817cca",
+    "saved/9326ccd089c5beeb4efda68f/irn/arrays.npz": "a5fee19267934232bb95cf65cd33d6419bb7d129567b437be4bbc6293643607f",
+    "saved/9326ccd089c5beeb4efda68f/irn/history.json": "5213473b9444e0edc6d4cf61f5f13f2ea45eed18990357002c5b3e7ad117931c",
+    "saved/9326ccd089c5beeb4efda68f/irn/summary.json": "4e671695ce65a9972ba62964243bf4a0118ee6cd061185becad28743691f7e63",
+    "saved/9326ccd089c5beeb4efda68f/irn/iso_exp_calls.json": "eae39533b9e02993897bfac2605dc940fd52c21142ccffe6e62e52a238e00997",
+    "saved/9326ccd089c5beeb4efda68f/validation.json": "c9a19b3064eb374284a3af5b2773348e51b78080a75acd7af81235b5cbf96a11",
+    "saved/a7d9ace8d82ff10f91af2490/rn/arrays.npz": "32dc1af96890fba73ce741846db8f12449da6da3bd47d7e4baa9391dc0221258",
+    "saved/a7d9ace8d82ff10f91af2490/rn/history.json": "e0e0825777efdbb1bb0cb6ce3170c49da9b4a83facf5e026b446f5b45e96112d",
+    "saved/a7d9ace8d82ff10f91af2490/rn/summary.json": "527595480eae03212849bf5671299fecc40c16460c8340638b9fe929451f446f",
+    "saved/a7d9ace8d82ff10f91af2490/irn/arrays.npz": "ee86968a63658f8a931ff888bbb2fef9cd710da2d7da634df0fd0359dd4c2537",
+    "saved/a7d9ace8d82ff10f91af2490/irn/history.json": "bdca0e370e065551e7a47ea52641b2bcac59d7f4af1582c29c3567790b3f8f8f",
+    "saved/a7d9ace8d82ff10f91af2490/irn/summary.json": "c5de3075769f3398531b6a5ca6356215abb0bc32934376e4a5b8b461a731df41",
+    "saved/a7d9ace8d82ff10f91af2490/irn/iso_exp_calls.json": "020b58c4cc4355696d701f87cfa2539c7da92cbf74f67307ad8320d8b15d0fff",
+    "saved/a7d9ace8d82ff10f91af2490/validation.json": "596bc0e24a6b5a80c8ec80420922e29053cafbeff4f62ebf29d96b2306e92b13",
+    "saved/eebacfcf91582cdec6232e9c/rn/arrays.npz": "1613cab2c1cf5a32565c3989755e73944b879ab83292b6575a640269225e7fb5",
+    "saved/eebacfcf91582cdec6232e9c/rn/history.json": "f940623b72276dbbd1222da87aa14e7590fc4140b1dab6126a50f986cf2302e3",
+    "saved/eebacfcf91582cdec6232e9c/rn/summary.json": "6395e367ce621652b387d95a18b0cb252ea2f31dfc696e034304fc3a5c2b1eab",
+    "saved/eebacfcf91582cdec6232e9c/irn/arrays.npz": "e02d7ada44c656b4486c13d3c728e37eacbb8d27759a278654a3ea1c6b651732",
+    "saved/eebacfcf91582cdec6232e9c/irn/history.json": "69f6c1918d6767f3a01feb937c6f45c31c66d7552fe1179401497e74eb6750c7",
+    "saved/eebacfcf91582cdec6232e9c/irn/summary.json": "b76f18e70e0bd553f67f23b96fcd79032c21cd53a401bd960aaac0265e5e9cd5",
+    "saved/eebacfcf91582cdec6232e9c/irn/iso_exp_calls.json": "6a40683f14a2bd59c4e843ea4ac8281a780828b71a2c54606097096001086d44",
+    "saved/eebacfcf91582cdec6232e9c/validation.json": "596bc0e24a6b5a80c8ec80420922e29053cafbeff4f62ebf29d96b2306e92b13",
+    "saved/f6bbf87ddf8c4d2f4c7d5efc/rn/arrays.npz": "11842afba35522862d7f27a7ace49cd3744eaf52accdec0cb15dec920f4fd154",
+    "saved/f6bbf87ddf8c4d2f4c7d5efc/rn/history.json": "4ea3c9b909b6239227a52da2bf95d1926ec9ba99568d3b3488e72ad8cce8a4e1",
+    "saved/f6bbf87ddf8c4d2f4c7d5efc/rn/summary.json": "cbb4c04d98e1695848f355fc1df74a2252ec2c041adf39184389c32e01b6dd81",
+    "saved/f6bbf87ddf8c4d2f4c7d5efc/irn/arrays.npz": "b99ff72ac8432cb7d166120dded25b5ef3643ddb551a3885d1323335a301d6a4",
+    "saved/f6bbf87ddf8c4d2f4c7d5efc/irn/history.json": "6f10074a1040653cd558bf2101e64dc04e6209e624c30e387ba10d1181d55190",
+    "saved/f6bbf87ddf8c4d2f4c7d5efc/irn/summary.json": "86073d080b019c7428687cc7143c480382771707587b6178ae01319f06496151",
+    "saved/f6bbf87ddf8c4d2f4c7d5efc/irn/iso_exp_calls.json": "040d0e9f386a0d1bf519e6d0e9255ea3a66a2a8347b882297b6431d5faf4adad",
+    "saved/f6bbf87ddf8c4d2f4c7d5efc/validation.json": "596bc0e24a6b5a80c8ec80420922e29053cafbeff4f62ebf29d96b2306e92b13",
+    "saved/f8ad3074b2942e36d8911e68/rn/arrays.npz": "756aa677eee907a4f6a6406f2ded88791c5fa00bbbc916cbad10de0ba7be7b26",
+    "saved/f8ad3074b2942e36d8911e68/rn/history.json": "0b2b3ae899da499c52274e216c67f76e94c6ed7bf752b058ca39f61d47ef7d4d",
+    "saved/f8ad3074b2942e36d8911e68/rn/summary.json": "401e91867a5de94808f7f4c59ec2df7116c889da335559d1d90591134577dc72",
+    "saved/f8ad3074b2942e36d8911e68/irn/arrays.npz": "d3752f1be7ac54526ee93c892e7fddedb5431aa7550b456e1fd327df01d8f253",
+    "saved/f8ad3074b2942e36d8911e68/irn/history.json": "b184890ad857b6dbe174b695dbeb947ebb6b03d1303b5d7ddd0f3f870933d894",
+    "saved/f8ad3074b2942e36d8911e68/irn/summary.json": "3a279a65abaf35b41f6ab9c73b94ec0338b75802a4ae8dc01cc78580ff1db18c",
+    "saved/f8ad3074b2942e36d8911e68/irn/iso_exp_calls.json": "5637e50da8ba5657b89ed6dd39ea9b16a2c742b85c882a48a500086b03b991b9",
+    "saved/f8ad3074b2942e36d8911e68/validation.json": "596bc0e24a6b5a80c8ec80420922e29053cafbeff4f62ebf29d96b2306e92b13",
+    "reference/positive/positive_z0_10_run_c5e60f69_target_error.png": "8e0c16c66bd139c07ee9eb7da18b73307d2d6bb695f253d8723092ba0bb487f3",
+    "reference/positive/positive_z0_100_run_7fb9f76c_target_error.png": "cd72623173585a884ce9678f31d8918528f31d459f9f85b7e896e77133d0993a",
+    "reference/positive/positive_z0_1000_run_f301e48d_target_error.png": "284c88f8368adb9c2e73f291c5b2adf84629b991550e30ce7b8cc55e7c18d8ec",
+    "reference/positive/positive_z0_10000_run_e465a15d_target_error.png": "61a901e4ec5560fa3ac37cf4b7fa119b1592b6e700ca012e2f26bd05f3ee5653",
+    "reference/positive/positive_z0_10_run_c5e60f69_field_norm.png": "ed65808260af9c7c8e39e915dbd03a10de39f419fe2a88f1778d779ae2f4ba99",
+    "reference/positive/positive_z0_100_run_7fb9f76c_field_norm.png": "5efe94570c62103d1b90dc3112baccce2e7462e73813d6de11c57bb7458db861",
+    "reference/positive/positive_z0_1000_run_f301e48d_field_norm.png": "71a117e79365a04933f3db8cbf3b5eab8291c8742536ccad4061c8d3847d61d1",
+    "reference/positive/positive_z0_10000_run_e465a15d_field_norm.png": "b50517b495da334a259da1e5ed7f736069c4856d30c099a777055805f5b75b11",
+    "reference/negative/negative_z0_m1p010101_run_216e2760_target_error.png": "c68d96d8959afe85590d0d3656846ce9fe1a40aa3b9bc05c4fb1db26ab22908d",
+    "reference/negative/negative_z0_1p818182_run_d8e268a5_target_error.png": "30364169c42e2b2e415eb7295c9ebfd5ba9d0f487a8bdce6c08d7b5d3de004df",
+    "reference/negative/negative_z0_2p222222_run_35eaf76e_target_error.png": "9ede97a7345e6c4d280202d2802021d4ea431615b01300d1c5fc391dbcccbc7c",
+    "reference/negative/negative_z0_20_run_e62cdf94_target_error.png": "0b8e9e19b383b75a7c58c285d057ddac09d8cd37be584d1b6aaa8e53607397fb",
+    "reference/negative/negative_z0_m1p010101_run_216e2760_field_norm.png": "05020ae57cbb4706b41cec7bd9972cee21be9137c57f8a9d5a0e2f076134751e",
+    "reference/negative/negative_z0_1p818182_run_d8e268a5_field_norm.png": "6ec261e1c6057506484cdbf1c21f1684d41ac2cd57fd8c29bcb793e69d51afdc",
+    "reference/negative/negative_z0_2p222222_run_35eaf76e_field_norm.png": "f60932dfbf47aecf04cf346eab4135e2acb2ba3ae00b49791d0b8669f583899d",
+    "reference/negative/negative_z0_20_run_e62cdf94_field_norm.png": "7ffc38f08cae159db2a749e2c919d896ad01ccabf951dadeefe9a5aa1c650446"
+  },
+  "zero_display_floor": 1e-17,
+  "cases": [
+    {
+      "case_id": "6b2ea74a85d86b9a3e845b6d",
+      "paper_id": "positive_10",
+      "family": "positive",
+      "config": {
+        "experiment": "banana",
+        "case_name": "banana_c01_identity_vertical",
+        "diffeomorphism": "banana",
+        "diffeo_params": {
+          "a": 0.5,
+          "offset": 0.0
+        },
+        "y0": [
+          0.0,
+          0.0
+        ],
+        "B": [
+          [
+            0.0
+          ],
+          [
+            1.0
+          ]
+        ],
+        "A": [
+          [
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "b": null,
+        "methods": [
+          "rn",
+          "irn"
+        ],
+        "validation": {
+          "root_tolerance": 1e-10,
+          "jacobian_sigma_tolerance": 1e-10
+        },
+        "solver": {
+          "max_iter": 40,
+          "target_tolerance_rn": 1e-08,
+          "target_tolerance_irn": 1e-08,
+          "stationarity_tolerance_rn": 1e-10,
+          "stationarity_tolerance_irn": 1e-10,
+          "step_tolerance_rn": 1e-13,
+          "step_tolerance_irn": 1e-13,
+          "linear_solve_sigma_tolerance": 1e-14,
+          "escape_radius": 10000000000.0,
+          "iso_exp_tolerance": 1e-08,
+          "iso_quadrature_order": 32
+        },
+        "verbose": false,
+        "show_plots": false,
+        "z_star": [
+          1.0
+        ],
+        "z0": [
+          10
+        ],
+        "save_figures": false
+      }
+    },
+    {
+      "case_id": "53b67f5c13d79ba1a1f64f67",
+      "paper_id": "positive_100",
+      "family": "positive",
+      "config": {
+        "experiment": "banana",
+        "case_name": "banana_positive_100_replacement_diagnostic",
+        "diffeomorphism": "banana",
+        "diffeo_params": {
+          "a": 0.5,
+          "offset": 0.0
+        },
+        "y0": [
+          0.0,
+          0.0
+        ],
+        "B": [
+          [
+            0.0
+          ],
+          [
+            1.0
+          ]
+        ],
+        "A": [
+          [
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "b": null,
+        "methods": [
+          "rn",
+          "irn"
+        ],
+        "validation": {
+          "root_tolerance": 1e-10,
+          "jacobian_sigma_tolerance": 1e-10
+        },
+        "solver": {
+          "max_iter": 40,
+          "target_tolerance_rn": 1e-08,
+          "target_tolerance_irn": 1e-08,
+          "stationarity_tolerance_rn": 1e-10,
+          "stationarity_tolerance_irn": 1e-10,
+          "step_tolerance_rn": 1e-13,
+          "step_tolerance_irn": 1e-13,
+          "linear_solve_sigma_tolerance": 1e-14,
+          "escape_radius": 10000000000.0,
+          "iso_exp_tolerance": 1e-08,
+          "iso_quadrature_order": 32
+        },
+        "verbose": false,
+        "show_plots": false,
+        "z_star": [
+          1.0
+        ],
+        "z0": [
+          100.0
+        ],
+        "save_figures": false
+      }
+    },
+    {
+      "case_id": "ba4139a410091ab1e5ef6b35",
+      "paper_id": "positive_1000",
+      "family": "positive",
+      "config": {
+        "experiment": "banana",
+        "case_name": "banana_c01_identity_vertical",
+        "diffeomorphism": "banana",
+        "diffeo_params": {
+          "a": 0.5,
+          "offset": 0.0
+        },
+        "y0": [
+          0.0,
+          0.0
+        ],
+        "B": [
+          [
+            0.0
+          ],
+          [
+            1.0
+          ]
+        ],
+        "A": [
+          [
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "b": null,
+        "methods": [
+          "rn",
+          "irn"
+        ],
+        "validation": {
+          "root_tolerance": 1e-10,
+          "jacobian_sigma_tolerance": 1e-10
+        },
+        "solver": {
+          "max_iter": 30,
+          "target_tolerance_rn": 1e-08,
+          "target_tolerance_irn": 1e-08,
+          "stationarity_tolerance_rn": 1e-10,
+          "stationarity_tolerance_irn": 1e-10,
+          "step_tolerance_rn": 1e-13,
+          "step_tolerance_irn": 1e-13,
+          "linear_solve_sigma_tolerance": 1e-14,
+          "escape_radius": 10000000000.0,
+          "iso_exp_tolerance": 1e-08,
+          "iso_quadrature_order": 32
+        },
+        "verbose": false,
+        "show_plots": false,
+        "z_star": [
+          1.0
+        ],
+        "z0": [
+          1000.0
+        ],
+        "save_figures": false
+      }
+    },
+    {
+      "case_id": "9326ccd089c5beeb4efda68f",
+      "paper_id": "positive_10000",
+      "family": "positive",
+      "config": {
+        "experiment": "banana",
+        "case_name": "banana_c01_identity_vertical",
+        "diffeomorphism": "banana",
+        "diffeo_params": {
+          "a": 0.5,
+          "offset": 0.0
+        },
+        "y0": [
+          0.0,
+          0.0
+        ],
+        "B": [
+          [
+            0.0
+          ],
+          [
+            1.0
+          ]
+        ],
+        "A": [
+          [
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "b": null,
+        "methods": [
+          "rn",
+          "irn"
+        ],
+        "validation": {
+          "root_tolerance": 1e-10,
+          "jacobian_sigma_tolerance": 1e-10
+        },
+        "solver": {
+          "max_iter": 30,
+          "target_tolerance_rn": 1e-08,
+          "target_tolerance_irn": 1e-08,
+          "stationarity_tolerance_rn": 1e-10,
+          "stationarity_tolerance_irn": 1e-10,
+          "step_tolerance_rn": 1e-13,
+          "step_tolerance_irn": 1e-13,
+          "linear_solve_sigma_tolerance": 1e-14,
+          "escape_radius": 10000000000.0,
+          "iso_exp_tolerance": 1e-08,
+          "iso_quadrature_order": 32
+        },
+        "verbose": false,
+        "show_plots": false,
+        "z_star": [
+          1.0
+        ],
+        "z0": [
+          10000.0
+        ],
+        "save_figures": false
+      }
+    },
+    {
+      "case_id": "a7d9ace8d82ff10f91af2490",
+      "paper_id": "negative_m1p0101010101010104",
+      "family": "negative",
+      "config": {
+        "experiment": "banana",
+        "case_name": "banana_c03_y2_only_vertical",
+        "diffeomorphism": "banana",
+        "diffeo_params": {
+          "a": 0.5,
+          "offset": 0.0
+        },
+        "y0": [
+          0.0,
+          0.0
+        ],
+        "B": [
+          [
+            0.0
+          ],
+          [
+            1.0
+          ]
+        ],
+        "A": [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "b": null,
+        "methods": [
+          "rn",
+          "irn"
+        ],
+        "validation": {
+          "root_tolerance": 1e-10,
+          "jacobian_sigma_tolerance": 1e-10
+        },
+        "solver": {
+          "max_iter": 30,
+          "target_tolerance_rn": 1e-08,
+          "target_tolerance_irn": 1e-08,
+          "stationarity_tolerance_rn": 1e-10,
+          "stationarity_tolerance_irn": 1e-10,
+          "step_tolerance_rn": 1e-13,
+          "step_tolerance_irn": 1e-13,
+          "linear_solve_sigma_tolerance": 1e-14,
+          "escape_radius": 10000000000.0,
+          "iso_exp_tolerance": 1e-08,
+          "iso_quadrature_order": 32
+        },
+        "verbose": false,
+        "show_plots": false,
+        "z_star": [
+          1.0
+        ],
+        "z0": [
+          -1.0101010101010104
+        ],
+        "save_figures": false
+      }
+    },
+    {
+      "case_id": "eebacfcf91582cdec6232e9c",
+      "paper_id": "negative_1p8181818181818166",
+      "family": "negative",
+      "config": {
+        "experiment": "banana",
+        "case_name": "banana_c03_y2_only_vertical",
+        "diffeomorphism": "banana",
+        "diffeo_params": {
+          "a": 0.5,
+          "offset": 0.0
+        },
+        "y0": [
+          0.0,
+          0.0
+        ],
+        "B": [
+          [
+            0.0
+          ],
+          [
+            1.0
+          ]
+        ],
+        "A": [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "b": null,
+        "methods": [
+          "rn",
+          "irn"
+        ],
+        "validation": {
+          "root_tolerance": 1e-10,
+          "jacobian_sigma_tolerance": 1e-10
+        },
+        "solver": {
+          "max_iter": 30,
+          "target_tolerance_rn": 1e-08,
+          "target_tolerance_irn": 1e-08,
+          "stationarity_tolerance_rn": 1e-10,
+          "stationarity_tolerance_irn": 1e-10,
+          "step_tolerance_rn": 1e-13,
+          "step_tolerance_irn": 1e-13,
+          "linear_solve_sigma_tolerance": 1e-14,
+          "escape_radius": 10000000000.0,
+          "iso_exp_tolerance": 1e-08,
+          "iso_quadrature_order": 32
+        },
+        "verbose": false,
+        "show_plots": false,
+        "z_star": [
+          1.0
+        ],
+        "z0": [
+          1.8181818181818166
+        ],
+        "save_figures": false
+      }
+    },
+    {
+      "case_id": "f6bbf87ddf8c4d2f4c7d5efc",
+      "paper_id": "negative_2p2222222222222214",
+      "family": "negative",
+      "config": {
+        "experiment": "banana",
+        "case_name": "banana_c03_y2_only_vertical",
+        "diffeomorphism": "banana",
+        "diffeo_params": {
+          "a": 0.5,
+          "offset": 0.0
+        },
+        "y0": [
+          0.0,
+          0.0
+        ],
+        "B": [
+          [
+            0.0
+          ],
+          [
+            1.0
+          ]
+        ],
+        "A": [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "b": null,
+        "methods": [
+          "rn",
+          "irn"
+        ],
+        "validation": {
+          "root_tolerance": 1e-10,
+          "jacobian_sigma_tolerance": 1e-10
+        },
+        "solver": {
+          "max_iter": 30,
+          "target_tolerance_rn": 1e-08,
+          "target_tolerance_irn": 1e-08,
+          "stationarity_tolerance_rn": 1e-10,
+          "stationarity_tolerance_irn": 1e-10,
+          "step_tolerance_rn": 1e-13,
+          "step_tolerance_irn": 1e-13,
+          "linear_solve_sigma_tolerance": 1e-14,
+          "escape_radius": 10000000000.0,
+          "iso_exp_tolerance": 1e-08,
+          "iso_quadrature_order": 32
+        },
+        "verbose": false,
+        "show_plots": false,
+        "z_star": [
+          1.0
+        ],
+        "z0": [
+          2.2222222222222214
+        ],
+        "save_figures": false
+      }
+    },
+    {
+      "case_id": "f8ad3074b2942e36d8911e68",
+      "paper_id": "negative_20",
+      "family": "negative",
+      "config": {
+        "experiment": "banana",
+        "case_name": "banana_c03_y2_only_vertical",
+        "diffeomorphism": "banana",
+        "diffeo_params": {
+          "a": 0.5,
+          "offset": 0.0
+        },
+        "y0": [
+          0.0,
+          0.0
+        ],
+        "B": [
+          [
+            0.0
+          ],
+          [
+            1.0
+          ]
+        ],
+        "A": [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "b": null,
+        "methods": [
+          "rn",
+          "irn"
+        ],
+        "validation": {
+          "root_tolerance": 1e-10,
+          "jacobian_sigma_tolerance": 1e-10
+        },
+        "solver": {
+          "max_iter": 30,
+          "target_tolerance_rn": 1e-08,
+          "target_tolerance_irn": 1e-08,
+          "stationarity_tolerance_rn": 1e-10,
+          "stationarity_tolerance_irn": 1e-10,
+          "step_tolerance_rn": 1e-13,
+          "step_tolerance_irn": 1e-13,
+          "linear_solve_sigma_tolerance": 1e-14,
+          "escape_radius": 10000000000.0,
+          "iso_exp_tolerance": 1e-08,
+          "iso_quadrature_order": 32
+        },
+        "verbose": false,
+        "show_plots": false,
+        "z_star": [
+          1.0
+        ],
+        "z0": [
+          20.0
+        ],
+        "save_figures": false
+      }
+    }
+  ],
+  "panels": [
+    {
+      "case_id": "6b2ea74a85d86b9a3e845b6d",
+      "metric": "target_error",
+      "figure_label": "fig:banana-positive-target-error",
+      "panel": "a",
+      "axis_limits": [
+        3.0839528461809905e-17,
+        17998.2
+      ],
+      "output": "positive/positive_z0_10_run_c5e60f69_target_error.png",
+      "reference_sha256": "8e0c16c66bd139c07ee9eb7da18b73307d2d6bb695f253d8723092ba0bb487f3"
+    },
+    {
+      "case_id": "53b67f5c13d79ba1a1f64f67",
+      "metric": "target_error",
+      "figure_label": "fig:banana-positive-target-error",
+      "panel": "b",
+      "axis_limits": [
+        3.0839528461809905e-17,
+        17998.2
+      ],
+      "output": "positive/positive_z0_100_run_7fb9f76c_target_error.png",
+      "reference_sha256": "cd72623173585a884ce9678f31d8918528f31d459f9f85b7e896e77133d0993a"
+    },
+    {
+      "case_id": "ba4139a410091ab1e5ef6b35",
+      "metric": "target_error",
+      "figure_label": "fig:banana-positive-target-error",
+      "panel": "c",
+      "axis_limits": [
+        3.0839528461809905e-17,
+        17998.2
+      ],
+      "output": "positive/positive_z0_1000_run_f301e48d_target_error.png",
+      "reference_sha256": "284c88f8368adb9c2e73f291c5b2adf84629b991550e30ce7b8cc55e7c18d8ec"
+    },
+    {
+      "case_id": "9326ccd089c5beeb4efda68f",
+      "metric": "target_error",
+      "figure_label": "fig:banana-positive-target-error",
+      "panel": "d",
+      "axis_limits": [
+        3.0839528461809905e-17,
+        17998.2
+      ],
+      "output": "positive/positive_z0_10000_run_e465a15d_target_error.png",
+      "reference_sha256": "61a901e4ec5560fa3ac37cf4b7fa119b1592b6e700ca012e2f26bd05f3ee5653"
+    },
+    {
+      "case_id": "6b2ea74a85d86b9a3e845b6d",
+      "metric": "field_norm",
+      "figure_label": "fig:banana-positive-field-norm",
+      "panel": "a",
+      "axis_limits": [
+        4.361367940788264e-17,
+        90000000.44982
+      ],
+      "output": "positive/positive_z0_10_run_c5e60f69_field_norm.png",
+      "reference_sha256": "ed65808260af9c7c8e39e915dbd03a10de39f419fe2a88f1778d779ae2f4ba99"
+    },
+    {
+      "case_id": "53b67f5c13d79ba1a1f64f67",
+      "metric": "field_norm",
+      "figure_label": "fig:banana-positive-field-norm",
+      "panel": "b",
+      "axis_limits": [
+        4.361367940788264e-17,
+        90000000.44982
+      ],
+      "output": "positive/positive_z0_100_run_7fb9f76c_field_norm.png",
+      "reference_sha256": "5efe94570c62103d1b90dc3112baccce2e7462e73813d6de11c57bb7458db861"
+    },
+    {
+      "case_id": "ba4139a410091ab1e5ef6b35",
+      "metric": "field_norm",
+      "figure_label": "fig:banana-positive-field-norm",
+      "panel": "c",
+      "axis_limits": [
+        4.361367940788264e-17,
+        90000000.44982
+      ],
+      "output": "positive/positive_z0_1000_run_f301e48d_field_norm.png",
+      "reference_sha256": "71a117e79365a04933f3db8cbf3b5eab8291c8742536ccad4061c8d3847d61d1"
+    },
+    {
+      "case_id": "9326ccd089c5beeb4efda68f",
+      "metric": "field_norm",
+      "figure_label": "fig:banana-positive-field-norm",
+      "panel": "d",
+      "axis_limits": [
+        4.361367940788264e-17,
+        90000000.44982
+      ],
+      "output": "positive/positive_z0_10000_run_e465a15d_field_norm.png",
+      "reference_sha256": "b50517b495da334a259da1e5ed7f736069c4856d30c099a777055805f5b75b11"
+    },
+    {
+      "case_id": "a7d9ace8d82ff10f91af2490",
+      "metric": "target_error",
+      "figure_label": "fig:banana-negative-target-error",
+      "panel": "a",
+      "axis_limits": [
+        5.5555555555555555e-18,
+        202905.8880031956
+      ],
+      "output": "negative/negative_z0_m1p010101_run_216e2760_target_error.png",
+      "reference_sha256": "c68d96d8959afe85590d0d3656846ce9fe1a40aa3b9bc05c4fb1db26ab22908d"
+    },
+    {
+      "case_id": "eebacfcf91582cdec6232e9c",
+      "metric": "target_error",
+      "figure_label": "fig:banana-negative-target-error",
+      "panel": "b",
+      "axis_limits": [
+        5.5555555555555555e-18,
+        202905.8880031956
+      ],
+      "output": "negative/negative_z0_1p818182_run_d8e268a5_target_error.png",
+      "reference_sha256": "30364169c42e2b2e415eb7295c9ebfd5ba9d0f487a8bdce6c08d7b5d3de004df"
+    },
+    {
+      "case_id": "f6bbf87ddf8c4d2f4c7d5efc",
+      "metric": "target_error",
+      "figure_label": "fig:banana-negative-target-error",
+      "panel": "c",
+      "axis_limits": [
+        5.5555555555555555e-18,
+        202905.8880031956
+      ],
+      "output": "negative/negative_z0_2p222222_run_35eaf76e_target_error.png",
+      "reference_sha256": "9ede97a7345e6c4d280202d2802021d4ea431615b01300d1c5fc391dbcccbc7c"
+    },
+    {
+      "case_id": "f8ad3074b2942e36d8911e68",
+      "metric": "target_error",
+      "figure_label": "fig:banana-negative-target-error",
+      "panel": "d",
+      "axis_limits": [
+        5.5555555555555555e-18,
+        202905.8880031956
+      ],
+      "output": "negative/negative_z0_20_run_e62cdf94_target_error.png",
+      "reference_sha256": "0b8e9e19b383b75a7c58c285d057ddac09d8cd37be584d1b6aaa8e53607397fb"
+    },
+    {
+      "case_id": "a7d9ace8d82ff10f91af2490",
+      "metric": "field_norm",
+      "figure_label": "fig:banana-negative-field-norm",
+      "panel": "a",
+      "axis_limits": [
+        5.5555555555555555e-18,
+        2.5455522724745627
+      ],
+      "output": "negative/negative_z0_m1p010101_run_216e2760_field_norm.png",
+      "reference_sha256": "05020ae57cbb4706b41cec7bd9972cee21be9137c57f8a9d5a0e2f076134751e"
+    },
+    {
+      "case_id": "eebacfcf91582cdec6232e9c",
+      "metric": "field_norm",
+      "figure_label": "fig:banana-negative-field-norm",
+      "panel": "b",
+      "axis_limits": [
+        5.5555555555555555e-18,
+        2.5455522724745627
+      ],
+      "output": "negative/negative_z0_1p818182_run_d8e268a5_field_norm.png",
+      "reference_sha256": "6ec261e1c6057506484cdbf1c21f1684d41ac2cd57fd8c29bcb793e69d51afdc"
+    },
+    {
+      "case_id": "f6bbf87ddf8c4d2f4c7d5efc",
+      "metric": "field_norm",
+      "figure_label": "fig:banana-negative-field-norm",
+      "panel": "c",
+      "axis_limits": [
+        5.5555555555555555e-18,
+        2.5455522724745627
+      ],
+      "output": "negative/negative_z0_2p222222_run_35eaf76e_field_norm.png",
+      "reference_sha256": "f60932dfbf47aecf04cf346eab4135e2acb2ba3ae00b49791d0b8669f583899d"
+    },
+    {
+      "case_id": "f8ad3074b2942e36d8911e68",
+      "metric": "field_norm",
+      "figure_label": "fig:banana-negative-field-norm",
+      "panel": "d",
+      "axis_limits": [
+        5.5555555555555555e-18,
+        2.5455522724745627
+      ],
+      "output": "negative/negative_z0_20_run_e62cdf94_field_norm.png",
+      "reference_sha256": "7ffc38f08cae159db2a749e2c919d896ad01ccabf951dadeefe9a5aa1c650446"
+    }
+  ]
+}

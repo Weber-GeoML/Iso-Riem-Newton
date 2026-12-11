@@ -1,0 +1,18 @@
+{
+  "at_utc": "2026-11-11T23:19:58.366772+00:00",
+  "IRD_count": 30,
+  "IRN_archived_count": 30,
+  "new_IRN_refinements": 0,
+  "new_Newton_direction_solves": 0,
+  "original_three_IRD_runs_preserved": 3,
+  "no_original_data_source_modified": true,
+  "equal_time_limitations_explicit": true,
+  "summary": {
+    "IRD_success": 0,
+    "IRD_capped": 30,
+    "IRD_failed": 0,
+    "IRN_saved_success_within_1200": 22,
+    "IRN_saved_converged_original_budget": 23,
+    "IRN_saved_capped_original_budget": 7
+  }
+}

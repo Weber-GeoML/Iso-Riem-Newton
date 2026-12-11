@@ -1,0 +1,139 @@
+{
+  "at_utc": "2026-11-11T23:19:58.281323+00:00",
+  "complete": true,
+  "cohort_n": 30,
+  "completed_IRD": 30,
+  "pending_IRD": 0,
+  "new_IRN_branches_executed_in_this_phase": 0,
+  "counts": {
+    "IRD_success": 0,
+    "IRD_capped": 30,
+    "IRD_failed": 0,
+    "IRN_saved_success_within_1200": 22,
+    "IRN_saved_converged_original_budget": 23,
+    "IRN_saved_capped_original_budget": 7
+  },
+  "paired_success": {
+    "both_success_by_budget": 0,
+    "IRD_only": 0,
+    "IRN_only": 22,
+    "neither": 8,
+    "pending_IRD": 0
+  },
+  "IRD_actual_wall_seconds": {
+    "n": 30,
+    "median": 1200.0431423119735,
+    "q25": 1200.029746572749,
+    "q75": 1200.066893280993,
+    "sum": 36002.06021053973
+  },
+  "IRD_success_time_seconds": {
+    "n": 0,
+    "median": null,
+    "q25": null,
+    "q75": null,
+    "sum": 0
+  },
+  "IRN_saved_success_return_time_seconds": {
+    "n": 23,
+    "median": 332.02340470813215,
+    "q25": 218.5775488334475,
+    "q75": 500.1361919584451,
+    "sum": 10157.348672871944
+  },
+  "IRD_failure_penalized_restricted_time_score": {
+    "n": 30,
+    "median": 1200.0,
+    "q25": 1200.0,
+    "q75": 1200.0,
+    "sum": 36000
+  },
+  "IRN_historical_failure_penalized_restricted_time_score": {
+    "n": 30,
+    "median": 424.2009663329227,
+    "q25": 282.79163485381287,
+    "q75": 1146.546446166758,
+    "sum": 18213.761285371846
+  },
+  "equal_time_supported": {
+    "30": {
+      "completed_IRD_pairs": 30,
+      "historical_IRN_comparable_pairs": 0,
+      "historical_IRN_missing_pairs": 30,
+      "conditional_IRN_over_IRD_residual_ratio": {
+        "n": 0,
+        "median": null,
+        "q25": null,
+        "q75": null,
+        "sum": 0
+      },
+      "warning": "Missing timestamps are concentrated in runs not yet terminated at this time, so the comparable subset can favor fast/converged IRN runs. No all30 equal-time claim."
+    },
+    "60": {
+      "completed_IRD_pairs": 30,
+      "historical_IRN_comparable_pairs": 0,
+      "historical_IRN_missing_pairs": 30,
+      "conditional_IRN_over_IRD_residual_ratio": {
+        "n": 0,
+        "median": null,
+        "q25": null,
+        "q75": null,
+        "sum": 0
+      },
+      "warning": "Missing timestamps are concentrated in runs not yet terminated at this time, so the comparable subset can favor fast/converged IRN runs. No all30 equal-time claim."
+    },
+    "120": {
+      "completed_IRD_pairs": 30,
+      "historical_IRN_comparable_pairs": 0,
+      "historical_IRN_missing_pairs": 30,
+      "conditional_IRN_over_IRD_residual_ratio": {
+        "n": 0,
+        "median": null,
+        "q25": null,
+        "q75": null,
+        "sum": 0
+      },
+      "warning": "Missing timestamps are concentrated in runs not yet terminated at this time, so the comparable subset can favor fast/converged IRN runs. No all30 equal-time claim."
+    },
+    "300": {
+      "completed_IRD_pairs": 30,
+      "historical_IRN_comparable_pairs": 9,
+      "historical_IRN_missing_pairs": 21,
+      "conditional_IRN_over_IRD_residual_ratio": {
+        "n": 9,
+        "median": 0.018514485253555722,
+        "q25": 0.008069594599131634,
+        "q75": 0.02179032864860197,
+        "sum": 0.17001966710600508
+      },
+      "warning": "Missing timestamps are concentrated in runs not yet terminated at this time, so the comparable subset can favor fast/converged IRN runs. No all30 equal-time claim."
+    },
+    "600": {
+      "completed_IRD_pairs": 30,
+      "historical_IRN_comparable_pairs": 19,
+      "historical_IRN_missing_pairs": 11,
+      "conditional_IRN_over_IRD_residual_ratio": {
+        "n": 19,
+        "median": 0.017334540982430535,
+        "q25": 0.005928488400408818,
+        "q75": 0.03964769081886775,
+        "sum": 0.6712090118961002
+      },
+      "warning": "Missing timestamps are concentrated in runs not yet terminated at this time, so the comparable subset can favor fast/converged IRN runs. No all30 equal-time claim."
+    },
+    "1200": {
+      "completed_IRD_pairs": 30,
+      "historical_IRN_comparable_pairs": 22,
+      "historical_IRN_missing_pairs": 8,
+      "conditional_IRN_over_IRD_residual_ratio": {
+        "n": 22,
+        "median": 0.022118273546737892,
+        "q25": 0.006379722264523388,
+        "q75": 0.05430493574379154,
+        "sum": 0.8679045511022477
+      },
+      "warning": "Missing timestamps are concentrated in runs not yet terminated at this time, so the comparable subset can favor fast/converged IRN runs. No all30 equal-time claim."
+    }
+  },
+  "no_whole_cohort_equal_time_curve_reconstruction": true
+}

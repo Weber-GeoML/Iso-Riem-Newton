@@ -1,0 +1,3201 @@
+{
+  "cases": {
+    "digit0": {
+      "history": {
+        "irn_exp": {
+          "classification": "inconclusive",
+          "common_residual_final": 16.685891418304656,
+          "descent_steps": 33,
+          "history": [
+            {
+              "common_residual": 17.99408676083928,
+              "iteration": 0,
+              "local_iteration": 0,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 8.200430815866378,
+              "iteration": 1,
+              "local_iteration": 1,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 6.046211057702136,
+              "iteration": 2,
+              "local_iteration": 2,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 4.037246260374036,
+              "iteration": 3,
+              "local_iteration": 3,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 4.140709055898687,
+              "iteration": 4,
+              "local_iteration": 4,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 3.657023228687465,
+              "iteration": 5,
+              "local_iteration": 5,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 2.3447313237637184,
+              "iteration": 6,
+              "local_iteration": 6,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 1.6458347108617342,
+              "iteration": 7,
+              "local_iteration": 7,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 1.3091483578713774,
+              "iteration": 8,
+              "local_iteration": 8,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 0.9703170951338298,
+              "iteration": 9,
+              "local_iteration": 9,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 1.1841912067664495,
+              "iteration": 10,
+              "local_iteration": 10,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 1.7024199055553901,
+              "iteration": 11,
+              "local_iteration": 11,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 1.8852929862097298,
+              "iteration": 12,
+              "local_iteration": 12,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 1.2599312650728351,
+              "iteration": 13,
+              "local_iteration": 13,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 1.400892199823639,
+              "iteration": 14,
+              "local_iteration": 14,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 2.0432034982432237,
+              "iteration": 15,
+              "local_iteration": 15,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 1.5479791244682444,
+              "iteration": 16,
+              "local_iteration": 16,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 1.5270682870838546,
+              "iteration": 17,
+              "local_iteration": 17,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 2.0201018089716056,
+              "iteration": 18,
+              "local_iteration": 18,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 3.5790805077137993,
+              "iteration": 19,
+              "local_iteration": 19,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 2.5074577575112205,
+              "iteration": 20,
+              "local_iteration": 20,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 1.3150228641436301,
+              "iteration": 21,
+              "local_iteration": 21,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 0.696653480064151,
+              "iteration": 22,
+              "local_iteration": 22,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 0.5002751681202785,
+              "iteration": 23,
+              "local_iteration": 23,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 0.41536366564800514,
+              "iteration": 24,
+              "local_iteration": 24,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 0.3824997514747156,
+              "iteration": 25,
+              "local_iteration": 25,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 0.4940904911040288,
+              "iteration": 26,
+              "local_iteration": 26,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 0.8007674099569048,
+              "iteration": 27,
+              "local_iteration": 27,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 1.1190920135359386,
+              "iteration": 28,
+              "local_iteration": 28,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 0.9574012799875621,
+              "iteration": 29,
+              "local_iteration": 29,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 0.9832551778547645,
+              "iteration": 30,
+              "local_iteration": 30,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 1.0079054378959953,
+              "iteration": 31,
+              "local_iteration": 31,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 0.5408125314193091,
+              "iteration": 32,
+              "local_iteration": 32,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 0.2636260339652811,
+              "iteration": 33,
+              "local_iteration": 0,
+              "stage": "newton_suffix"
+            },
+            {
+              "common_residual": 0.4689224457204629,
+              "iteration": 34,
+              "local_iteration": 1,
+              "stage": "newton_suffix"
+            },
+            {
+              "common_residual": 6.3341574300974015,
+              "iteration": 35,
+              "local_iteration": 2,
+              "stage": "newton_suffix"
+            },
+            {
+              "common_residual": 6.412626999093292,
+              "iteration": 36,
+              "local_iteration": 3,
+              "stage": "newton_suffix"
+            },
+            {
+              "common_residual": 9.34159700138084,
+              "iteration": 37,
+              "local_iteration": 4,
+              "stage": "newton_suffix"
+            },
+            {
+              "common_residual": 7.9888364425311185,
+              "iteration": 38,
+              "local_iteration": 5,
+              "stage": "newton_suffix"
+            },
+            {
+              "common_residual": 11.531627312994539,
+              "iteration": 39,
+              "local_iteration": 6,
+              "stage": "newton_suffix"
+            },
+            {
+              "common_residual": 14.421536305235826,
+              "iteration": 40,
+              "local_iteration": 7,
+              "stage": "newton_suffix"
+            },
+            {
+              "common_residual": 18.75155589485576,
+              "iteration": 41,
+              "local_iteration": 8,
+              "stage": "newton_suffix"
+            },
+            {
+              "common_residual": 17.26177798217377,
+              "iteration": 42,
+              "local_iteration": 9,
+              "stage": "newton_suffix"
+            },
+            {
+              "common_residual": 18.574895605440013,
+              "iteration": 43,
+              "local_iteration": 10,
+              "stage": "newton_suffix"
+            },
+            {
+              "common_residual": 18.714115691154895,
+              "iteration": 44,
+              "local_iteration": 11,
+              "stage": "newton_suffix"
+            },
+            {
+              "common_residual": 23.272383473613072,
+              "iteration": 45,
+              "local_iteration": 12,
+              "stage": "newton_suffix"
+            },
+            {
+              "common_residual": 22.278756500571813,
+              "iteration": 46,
+              "local_iteration": 13,
+              "stage": "newton_suffix"
+            },
+            {
+              "common_residual": 23.573034341720533,
+              "iteration": 47,
+              "local_iteration": 14,
+              "stage": "newton_suffix"
+            },
+            {
+              "common_residual": 26.229963599837216,
+              "iteration": 48,
+              "local_iteration": 15,
+              "stage": "newton_suffix"
+            },
+            {
+              "common_residual": 21.09013550348496,
+              "iteration": 49,
+              "local_iteration": 16,
+              "stage": "newton_suffix"
+            },
+            {
+              "common_residual": 32.49154662456529,
+              "iteration": 50,
+              "local_iteration": 17,
+              "stage": "newton_suffix"
+            },
+            {
+              "common_residual": 30.79266490454404,
+              "iteration": 51,
+              "local_iteration": 18,
+              "stage": "newton_suffix"
+            },
+            {
+              "common_residual": 2350.5978750732397,
+              "iteration": 52,
+              "local_iteration": 19,
+              "stage": "newton_suffix"
+            },
+            {
+              "common_residual": 16.685891418304656,
+              "iteration": 53,
+              "local_iteration": 20,
+              "stage": "newton_suffix"
+            }
+          ],
+          "newton_started": true,
+          "newton_steps": 20,
+          "num_steps": 53,
+          "objective_final": 1538.3639553135595,
+          "status": "iteration_cap_reached",
+          "switch_step": 33
+        },
+        "irn_iso": {
+          "classification": "inconclusive",
+          "common_residual_final": 233.95300849398834,
+          "descent_steps": 33,
+          "history": [
+            {
+              "common_residual": 17.99408676083928,
+              "iteration": 0,
+              "local_iteration": 0,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 8.200430815866378,
+              "iteration": 1,
+              "local_iteration": 1,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 6.046211057702136,
+              "iteration": 2,
+              "local_iteration": 2,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 4.037246260374036,
+              "iteration": 3,
+              "local_iteration": 3,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 4.140709055898687,
+              "iteration": 4,
+              "local_iteration": 4,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 3.657023228687465,
+              "iteration": 5,
+              "local_iteration": 5,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 2.3447313237637184,
+              "iteration": 6,
+              "local_iteration": 6,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 1.6458347108617342,
+              "iteration": 7,
+              "local_iteration": 7,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 1.3091483578713774,
+              "iteration": 8,
+              "local_iteration": 8,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 0.9703170951338298,
+              "iteration": 9,
+              "local_iteration": 9,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 1.1841912067664495,
+              "iteration": 10,
+              "local_iteration": 10,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 1.7024199055553901,
+              "iteration": 11,
+              "local_iteration": 11,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 1.8852929862097298,
+              "iteration": 12,
+              "local_iteration": 12,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 1.2599312650728351,
+              "iteration": 13,
+              "local_iteration": 13,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 1.400892199823639,
+              "iteration": 14,
+              "local_iteration": 14,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 2.0432034982432237,
+              "iteration": 15,
+              "local_iteration": 15,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 1.5479791244682444,
+              "iteration": 16,
+              "local_iteration": 16,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 1.5270682870838546,
+              "iteration": 17,
+              "local_iteration": 17,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 2.0201018089716056,
+              "iteration": 18,
+              "local_iteration": 18,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 3.5790805077137993,
+              "iteration": 19,
+              "local_iteration": 19,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 2.5074577575112205,
+              "iteration": 20,
+              "local_iteration": 20,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 1.3150228641436301,
+              "iteration": 21,
+              "local_iteration": 21,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 0.696653480064151,
+              "iteration": 22,
+              "local_iteration": 22,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 0.5002751681202785,
+              "iteration": 23,
+              "local_iteration": 23,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 0.41536366564800514,
+              "iteration": 24,
+              "local_iteration": 24,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 0.3824997514747156,
+              "iteration": 25,
+              "local_iteration": 25,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 0.4940904911040288,
+              "iteration": 26,
+              "local_iteration": 26,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 0.8007674099569048,
+              "iteration": 27,
+              "local_iteration": 27,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 1.1190920135359386,
+              "iteration": 28,
+              "local_iteration": 28,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 0.9574012799875621,
+              "iteration": 29,
+              "local_iteration": 29,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 0.9832551778547645,
+              "iteration": 30,
+              "local_iteration": 30,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 1.0079054378959953,
+              "iteration": 31,
+              "local_iteration": 31,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 0.5408125314193091,
+              "iteration": 32,
+              "local_iteration": 32,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 0.2636260339652811,
+              "iteration": 33,
+              "local_iteration": 0,
+              "stage": "newton_suffix"
+            },
+            {
+              "common_residual": 0.4577577481264847,
+              "iteration": 34,
+              "local_iteration": 1,
+              "stage": "newton_suffix"
+            },
+            {
+              "common_residual": 5.492387083032859,
+              "iteration": 35,
+              "local_iteration": 2,
+              "stage": "newton_suffix"
+            },
+            {
+              "common_residual": 7.0617045000816,
+              "iteration": 36,
+              "local_iteration": 3,
+              "stage": "newton_suffix"
+            },
+            {
+              "common_residual": 14.923340938113816,
+              "iteration": 37,
+              "local_iteration": 4,
+              "stage": "newton_suffix"
+            },
+            {
+              "common_residual": 14.709555365726944,
+              "iteration": 38,
+              "local_iteration": 5,
+              "stage": "newton_suffix"
+            },
+            {
+              "common_residual": 11.304963960588491,
+              "iteration": 39,
+              "local_iteration": 6,
+              "stage": "newton_suffix"
+            },
+            {
+              "common_residual": 13.1686774787409,
+              "iteration": 40,
+              "local_iteration": 7,
+              "stage": "newton_suffix"
+            },
+            {
+              "common_residual": 12.259101284452514,
+              "iteration": 41,
+              "local_iteration": 8,
+              "stage": "newton_suffix"
+            },
+            {
+              "common_residual": 14.523549234079711,
+              "iteration": 42,
+              "local_iteration": 9,
+              "stage": "newton_suffix"
+            },
+            {
+              "common_residual": 17.051686309131778,
+              "iteration": 43,
+              "local_iteration": 10,
+              "stage": "newton_suffix"
+            },
+            {
+              "common_residual": 17.13211133670571,
+              "iteration": 44,
+              "local_iteration": 11,
+              "stage": "newton_suffix"
+            },
+            {
+              "common_residual": 18.228083947235564,
+              "iteration": 45,
+              "local_iteration": 12,
+              "stage": "newton_suffix"
+            },
+            {
+              "common_residual": 125.45157295086683,
+              "iteration": 46,
+              "local_iteration": 13,
+              "stage": "newton_suffix"
+            },
+            {
+              "common_residual": 68.49560592464053,
+              "iteration": 47,
+              "local_iteration": 14,
+              "stage": "newton_suffix"
+            },
+            {
+              "common_residual": 120.94207084746272,
+              "iteration": 48,
+              "local_iteration": 15,
+              "stage": "newton_suffix"
+            },
+            {
+              "common_residual": 157.67357673155533,
+              "iteration": 49,
+              "local_iteration": 16,
+              "stage": "newton_suffix"
+            },
+            {
+              "common_residual": 169.94689855626297,
+              "iteration": 50,
+              "local_iteration": 17,
+              "stage": "newton_suffix"
+            },
+            {
+              "common_residual": 132.14983196733382,
+              "iteration": 51,
+              "local_iteration": 18,
+              "stage": "newton_suffix"
+            },
+            {
+              "common_residual": 406.9628408241497,
+              "iteration": 52,
+              "local_iteration": 19,
+              "stage": "newton_suffix"
+            },
+            {
+              "common_residual": 233.95300849398834,
+              "iteration": 53,
+              "local_iteration": 20,
+              "stage": "newton_suffix"
+            }
+          ],
+          "newton_started": true,
+          "newton_steps": 20,
+          "num_steps": 53,
+          "objective_final": 28911.940532688433,
+          "status": "iteration_cap_reached",
+          "switch_step": 33
+        },
+        "rd_rn": {
+          "classification": "failed",
+          "common_residual_final": 0.32575212672200204,
+          "descent_steps": 100,
+          "history": [
+            {
+              "common_residual": 17.99408676083928,
+              "iteration": 0,
+              "local_iteration": 0,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 12.341384325539444,
+              "iteration": 1,
+              "local_iteration": 1,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 11.06667261959604,
+              "iteration": 2,
+              "local_iteration": 2,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 10.00864506265525,
+              "iteration": 3,
+              "local_iteration": 3,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 7.011817675933382,
+              "iteration": 4,
+              "local_iteration": 4,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 7.18540373897617,
+              "iteration": 5,
+              "local_iteration": 5,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 6.259525685006869,
+              "iteration": 6,
+              "local_iteration": 6,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 5.614744768319604,
+              "iteration": 7,
+              "local_iteration": 7,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 5.233328126717252,
+              "iteration": 8,
+              "local_iteration": 8,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 4.906793544195915,
+              "iteration": 9,
+              "local_iteration": 9,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 4.5539375109850715,
+              "iteration": 10,
+              "local_iteration": 10,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 4.287044012760791,
+              "iteration": 11,
+              "local_iteration": 11,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 4.112699435201395,
+              "iteration": 12,
+              "local_iteration": 12,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 3.7513176695858714,
+              "iteration": 13,
+              "local_iteration": 13,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 3.7959255123833375,
+              "iteration": 14,
+              "local_iteration": 14,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 3.3756882058185154,
+              "iteration": 15,
+              "local_iteration": 15,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 3.514128167974115,
+              "iteration": 16,
+              "local_iteration": 16,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 3.137461000785984,
+              "iteration": 17,
+              "local_iteration": 17,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 3.266377663310323,
+              "iteration": 18,
+              "local_iteration": 18,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 3.250530548597041,
+              "iteration": 19,
+              "local_iteration": 19,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 3.104604630574549,
+              "iteration": 20,
+              "local_iteration": 20,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 3.038346056515058,
+              "iteration": 21,
+              "local_iteration": 21,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 3.413568776115919,
+              "iteration": 22,
+              "local_iteration": 22,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 3.0205904192378097,
+              "iteration": 23,
+              "local_iteration": 23,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 3.1453498775428326,
+              "iteration": 24,
+              "local_iteration": 24,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 2.855478019653722,
+              "iteration": 25,
+              "local_iteration": 25,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 2.8802205105507994,
+              "iteration": 26,
+              "local_iteration": 26,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 2.6890358283792657,
+              "iteration": 27,
+              "local_iteration": 27,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 2.7240446916539787,
+              "iteration": 28,
+              "local_iteration": 28,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 2.584316246996321,
+              "iteration": 29,
+              "local_iteration": 29,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 2.6352454950429998,
+              "iteration": 30,
+              "local_iteration": 30,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 2.4712157485262196,
+              "iteration": 31,
+              "local_iteration": 31,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 2.3960443460178076,
+              "iteration": 32,
+              "local_iteration": 32,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 2.364035753787877,
+              "iteration": 33,
+              "local_iteration": 33,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 2.3121016790096993,
+              "iteration": 34,
+              "local_iteration": 34,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 2.2742567521192223,
+              "iteration": 35,
+              "local_iteration": 35,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 2.254875168197034,
+              "iteration": 36,
+              "local_iteration": 36,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 2.1232245344749834,
+              "iteration": 37,
+              "local_iteration": 37,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 2.3312628332787564,
+              "iteration": 38,
+              "local_iteration": 38,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 2.034178698096473,
+              "iteration": 39,
+              "local_iteration": 39,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 2.1197486321383305,
+              "iteration": 40,
+              "local_iteration": 40,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 1.948358185602175,
+              "iteration": 41,
+              "local_iteration": 41,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 2.1364527585850355,
+              "iteration": 42,
+              "local_iteration": 42,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 1.8529410919566651,
+              "iteration": 43,
+              "local_iteration": 43,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 1.9193601938467115,
+              "iteration": 44,
+              "local_iteration": 44,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 1.7437380968266656,
+              "iteration": 45,
+              "local_iteration": 45,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 1.8796035783500802,
+              "iteration": 46,
+              "local_iteration": 46,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 1.6107480662270928,
+              "iteration": 47,
+              "local_iteration": 47,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 1.646863551509578,
+              "iteration": 48,
+              "local_iteration": 48,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 1.476932918319871,
+              "iteration": 49,
+              "local_iteration": 49,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 1.4826186974184323,
+              "iteration": 50,
+              "local_iteration": 50,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 1.3635044023277663,
+              "iteration": 51,
+              "local_iteration": 51,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 1.380544754348153,
+              "iteration": 52,
+              "local_iteration": 52,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 1.2329687258209616,
+              "iteration": 53,
+              "local_iteration": 53,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 1.242785096746226,
+              "iteration": 54,
+              "local_iteration": 54,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 1.1640009181600681,
+              "iteration": 55,
+              "local_iteration": 55,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 1.1677080630754073,
+              "iteration": 56,
+              "local_iteration": 56,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 1.0529451349973284,
+              "iteration": 57,
+              "local_iteration": 57,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 1.060571418338742,
+              "iteration": 58,
+              "local_iteration": 58,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 1.0074220576014923,
+              "iteration": 59,
+              "local_iteration": 59,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 0.9940476316593838,
+              "iteration": 60,
+              "local_iteration": 60,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 0.9177908813020665,
+              "iteration": 61,
+              "local_iteration": 61,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 0.9093030870430933,
+              "iteration": 62,
+              "local_iteration": 62,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 0.8747428399316983,
+              "iteration": 63,
+              "local_iteration": 63,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 0.8437255846910542,
+              "iteration": 64,
+              "local_iteration": 64,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 0.7987730893446352,
+              "iteration": 65,
+              "local_iteration": 65,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 0.7798773533935632,
+              "iteration": 66,
+              "local_iteration": 66,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 0.7541577281832543,
+              "iteration": 67,
+              "local_iteration": 67,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 0.7253092151840859,
+              "iteration": 68,
+              "local_iteration": 68,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 0.6990218426060267,
+              "iteration": 69,
+              "local_iteration": 69,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 0.6933324941234885,
+              "iteration": 70,
+              "local_iteration": 70,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 0.6596470537542993,
+              "iteration": 71,
+              "local_iteration": 71,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 0.6398621364556083,
+              "iteration": 72,
+              "local_iteration": 72,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 0.6245479423106728,
+              "iteration": 73,
+              "local_iteration": 73,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 0.6023568607703184,
+              "iteration": 74,
+              "local_iteration": 74,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 0.591768360422054,
+              "iteration": 75,
+              "local_iteration": 75,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 0.5689916859561771,
+              "iteration": 76,
+              "local_iteration": 76,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 0.560239705743379,
+              "iteration": 77,
+              "local_iteration": 77,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 0.5390080800747657,
+              "iteration": 78,
+              "local_iteration": 78,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 0.5305000626345381,
+              "iteration": 79,
+              "local_iteration": 79,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 0.5120514242370935,
+              "iteration": 80,
+              "local_iteration": 80,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 0.5030965617566229,
+              "iteration": 81,
+              "local_iteration": 81,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 0.4877144983473508,
+              "iteration": 82,
+              "local_iteration": 82,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 0.4921218665980081,
+              "iteration": 83,
+              "local_iteration": 83,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 0.4547008332845036,
+              "iteration": 84,
+              "local_iteration": 84,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 0.45452577484078793,
+              "iteration": 85,
+              "local_iteration": 85,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 0.4337621100687737,
+              "iteration": 86,
+              "local_iteration": 86,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 0.42877774777383854,
+              "iteration": 87,
+              "local_iteration": 87,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 0.43052684455666895,
+              "iteration": 88,
+              "local_iteration": 88,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 0.4099247029293543,
+              "iteration": 89,
+              "local_iteration": 89,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 0.4070035300020838,
+              "iteration": 90,
+              "local_iteration": 90,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 0.39271650980153877,
+              "iteration": 91,
+              "local_iteration": 91,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 0.3866276450560678,
+              "iteration": 92,
+              "local_iteration": 92,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 0.377207917805174,
+              "iteration": 93,
+              "local_iteration": 93,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 0.36947019437949485,
+              "iteration": 94,
+              "local_iteration": 94,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 0.3733264922531794,
+              "iteration": 95,
+              "local_iteration": 95,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 0.35471428668058946,
+              "iteration": 96,
+              "local_iteration": 96,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 0.36831523924130405,
+              "iteration": 97,
+              "local_iteration": 97,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 0.33689750257275386,
+              "iteration": 98,
+              "local_iteration": 98,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 0.33742638686924736,
+              "iteration": 99,
+              "local_iteration": 99,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 0.32575212672200204,
+              "iteration": 100,
+              "local_iteration": 100,
+              "stage": "descent_prefix"
+            }
+          ],
+          "newton_started": false,
+          "newton_steps": 0,
+          "num_steps": 100,
+          "objective_final": 149.07660010939856,
+          "status": "warm_start_budget_exhausted",
+          "switch_step": null
+        }
+      },
+      "native_sha256": {
+        "baseline.png": "8f60c0de543d8e9c2231fc62f8086978992b695af362b11d9d37d951df634f04",
+        "clean.png": "d757dc07feb2a2c57c8555f8e4088d2732af784ec04d04c134edac0719c2cfe9",
+        "exp-irn.png": "b9ca7c4d7252f6ef51530ecb7a4724dc93110eaea9954bb38ef5cb14b820bb97",
+        "iso-irn.png": "8edc2b2951a8569e45372af043cccf69db7176d2b255ea244dc58e77db465c97",
+        "noisy.png": "f33e0cd2acac4b1e41fe218489efce1ef6be37f34ca82ee467d499dc3922c91a"
+      },
+      "rasters": {
+        "baseline.png": "AAAAAAAAAAAAAAAAAQAAAAAAAAAAAAEAAAAAAAAAAAAAAAAAAQAAAAEAAQAAAAAAAAAAAAAAAQAAAAAAAAEAAAAAAAAAAAAAAAAAAAEAAAABAAAAAAAAAAEAAQAAAAAAAAAAAAAAAAAAAAEAAgIAAAAAAAAAAAAAAAAAAAABAAdLAAAFAAAAAAEAAAAAAAAAAAIDAgAAAAAACD3//+5tAAQAAgAAAAAAAAAAAAECAwMAAAEABEm////87Z4YAAQAAgAAAAAAAAABAwMHBwsACQmm4tvB8P//8ggCAwIBAAAAAAABAAEDAhAEJENs/7poRofm//9vAAAAAQAAAAAAAQACAwIAAlzy8rqdaytCuf/53gYAAAEAAAAAAQECAgAAAACf9OuHkmkAFmrl/1kDAAAAAAAAAAEBAAEBAAB04/d2DAYAAAA309A1AgABAAAAAAABAAECCAIQoPKdNQAAAAAAYeOkAAAAAAAAAAAAAAABAgQAEfKUDgMAAAACADX/tQAAAAAAAAAAAAAAAQAAAEbtNAIAAAABBAB8/6sAAAAAAAAAAAAAAQEAAAWc/xwAAAMABQMAhf+sAAEAAAAAAAAAAAAAAAAK195QBAAAAAIARv/90QwAAAAAAAAAAAAAAQAArveOCAAAAAAAAJP/6AABAgAAAAAAAAAAAAEEAIHISgAAAAIAAACr/1IAAAAAAAAAAAAAAAAAAgeaowAAAAIAAgCS/twfAwAAAQAAAQAAAAAAAAABs8UUAAIAAg6jtMUAAAEAAAAAAQEBAAAAAAAAAM3sMQQAAFPu07cFAAAAAAEAAAEBAAAAAAAAAABh/bpXbK7i/9UyAAEAAAAAAAAAAQAAAAAAAAAADY7/8fn//99SAwQAAQAAAAAAAQAAAAAAAQABAwAVgq/l9ZAgAAIBAQAAAAAAAAAAAAAAAAAAAAABAgACAAMEAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAAAAAA==",
+        "clean.png": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADKJ9cJ8BwAAAAAAAAAAAAAAAAAAAAAAAAAAAG3o/t7t/qcKAAAAAAAAAAAAAAAAAAAAAAAABkrm7mYIK2f+YAAAAAAAAAAAAAAAAAAAAAAAAHH+/rEAAAAe/s8PAAAAAAAAAAAAAAAAAAAAAC/q/v7wSwAAHv7+NQAAAAAAAAAAAAAAAAAAAACv/v5hmfQVAB7+/jUAAAAAAAAAAAAAAAAAAAA4+fM3BARvDAAe/v41AAAAAAAAAAAAAAAAAAAA4v6kAAAAAAAAHv74MAAAAAAAAAAAAAAAAAAAD+fnKgAAAAAAAB7+vQAAAAAAAAAAAAAAAAAAAHb+gQAAAAAAAAAe/moAAAAAAAAAAAAAAAAAADj0/l4AAAAAAAAEmf5HAAAAAAAAAAAAAAAAAABI/tYHAAAAAAAAcf/tLQAAAAAAAAAAAAAAAAAAff5fAAAAAAAAALf+mgAAAAAAAAAAAAAAAAAAAL7+HQAAAAAAAED84QIAAAAAAAAAAAAAAAAAAAC+/h0AAAAAAEb1/Y8AAAAAAAAAAAAAAAAAAAAa3P4dAAAAADPw/qUAAAAAAAAAAAAAAAAAAAAAAL7+HQAAAErO/sMlAAAAAAAAAAAAAAAAAAAAAABg/mcECJ7v/rgQAAAAAAAAAAAAAAAAAAAAAAAACqf+3d/+/owGAAAAAAAAAAAAAAAAAAAAAAAAAAAGe/n+6zUEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+        "exp-irn.png": "AQAAAAAAFQsAAAEAEC0kCgYQAAAAIAUJABYBACwGBgoAAzQYAAAfUiwkOhMAEBU5br8AFyAAAAINAwCnAAMp131YTKU2AIXNCgbDhkP/hHORFQAMCwDP//9dtf/2qOfI9Bw0MwUEgszL3qTO/wAAAAwSfP30MxB8f+Xiy+WqxGMGEa/X//19vf+EABIdN5H/YlFCdhsAP+P69f//cDCci6TMuJiksz4mDgCf/6o5SIgrHwC0/+7///848o06nNvrmjwnMg0YDdFxHBUZWy2w//////94Wf//jpL/9d4CAAAAI2nJw+i6TKW6//////+OOrPHwAA5ZZv/sAAAAAC///7j2Qtb////////AAAAQRIADzYUfDIWAAlq//T/+KEOSP/R6y0nGAUAACUaDxw5AAEAAAARO+D/GjxQGFvK/1lzMxwAfQAlIDQAFzZT/y49CgG/nwBbADMv/8r+/88AAAApAAAARcb/vP//AACA/z0AABMAmv//////4YVItAEPRrsJyO//ywAAKd3/eUPw//+PtKj///P/lJ7R/wAzCcX//w4AAwNk+SUA9f/////1x//Q/93///93AF5wnN+CAAB5//8UZ2QAtL0zKwCKeG6h///qHgCVk93/3Sgsa5pMAxmLD2SSXxEBAHkQADj////////4/5oSKG2eoz++5yJGbGGXAAAArwCQ//+nc//LXetOACA0z//71vP/xt7FAAAAOv9m////y////6HwtwAAFDfg7uD/////8RUAEB27/////////////wAAAABSlZGo0Oeb3YkwHADF/////9GN3/////90DAAAXh140re+1tjm3rOq793w7fXCJIH/uOc0MQAPAAEABv/y5uWzi+ro//////+cMU7g///JgTsZBAAACAC796JVhLr/3P/q//+gL5d0w/L//7czAAkBCAgYQqUVU8StrMr/7v/3nanWnMTr////PxoAAAAACAYAABdaIC99hRlRokBqIAAbQ4VrMg8AAAUQAAc2BQwMFAYPCAABAAksCB4FAAIAABAhEw==",
+        "iso-irn.png": "AAoAAAAA//8AAGgAAP8AAOD/pij//wAAAAAArvOWAOqt////AAAoAFUAAACAdAAA/xcAAMUAAAAA///////YAAAdAAAAAB+0//8AAJQAAAAAAAANzpb///+sAAAfAP//FxdIAP//T8P//wAAHQD//zv//wBaAAAAAAAA/wAAANf//9D///8AzAAA/wBiuv/dKQCWAOj///8AAP////8Tgf//AP////8x////GgAAKrX////WAAAA//8A/wBAAP///z4AAP///wCMAAAA/wAAAAAA////////NgAAkwAAAAAAAAAAAACuAAAHAAAAAP////8AAAAA////AF0AMQAAAP///wD/AAAAAP/////D/4kA/////wAA/wAAAGUA//+i//8AAK///wD/AAAAAAAAAP8A/wAAAP8A/wD/Tf///////wAAWACiAAD//wArAADFAP8AAP//AP///wD3/wAAAAAAAP+i/wD//+L/AADa/////wAAAC8Z////AAD/bQAAAP8A///g/yr///////9k6v8AAP//AACE////SAD//5MlAAAA////hwAAAA3//wAAC54A///CAAD//////zzUAK////+Q/wAA/wAA////zv8AAAD//////yIAAADa/wD//wAArf//AP//////vgBZ///wAAAAAAAA7/9c//8AAAAAAP///wAAAAAAAP//AABCAAAA////AOCEKY7/AAAAAAAA//8A/////wD//wAATf8k/////1AAAAD/dwAAAP///////wAAAP8A////AAAAAgAAAAAAAEwAAAAA////0AAAAP8AAFL//wBHr//WAAAAAAD/AP+r//////8AAAAAAP///z4AAP//RQAAAP8A/94AAP//////AAAA/////wCFAABt/9BU1f//ADfU/wD/////AAAA////////7wAAAGoA/yJA//////////8AAABfAP//////AAAc///eNAAAAAB81v///wAA///L///z/////wAAkOT/6NUAAAB6ACMA0wAAAP//kv///5T/AF0AAA==",
+        "noisy.png": "JzYAEQEAAAAAAA8yFBcTAAApACIPFwAAAAAyBwAAAFwAEQArAAsXFgAAABgjK1oABgAAACsAAAAAACUIAAAvLAAAAxpaAAMJAAAAAAAAAAAAAAAAERpKACsAFwAAbBUAABoAFwAgGQAAEgAXIQAyAAA7AAYAAAAOAC4EEhQaGAA1AAAIAAAAAAAAPRIADys1BQACEU8ABSoAADSj1rKKKwAAKBEDZC0AAAAAJw0ESBYCMREAGn7//7SU//cAEQAFAEIAAjkAGQAxFgBZAwYAACqJ5kcQbkP/MgcJAwAUHQQAKAAOACoZHCJHAEHk4qkAAABlwdA3AEYBAAgAMAAnFjUgTwkAAVXrx//uOQALAP//XQBSBx8FFSAJGgAAAAABAAC7/7CagP8AAAD/8VgADgQAJwxVABMAAAUAEgBY4/8WABawJQBL/+cyXBwOVwADAyoVAAAAAAAM//F0CzEcAAwDFdP/ghwUAAAzAFYXADEXABEAAOjYFwpQOjIVAAD/5AAAPQAAFhYXNAA3EgAAAET/dAAlV1EAGwAA6VgLDQATDgAAAAACAD5DABT/+gAAHAAAAABFqtItTQAmJwAAAQsATgAAKDU69LI4JAAALwYOg+60XwAAEygAAAAgAAAAOyAAatCRABgAEQ0OAKP/3AkUQAAATQAOAAAAAAAbAKvaLgAUDAYJKFf+tAA5DgcALQAGAAQAEwgAJwDk/xgAAAAAH0PC/84AGUEKAA8WAAoAAwAAAAB0fawAEDk/ACOhx+4mAAA3FRYADgAABgAAABIAMOz/IggACDHiysNQYyIDOgAAGQAtAC4tABYqAABx8DMAAJP+z9xJACUxBQAAAAAAIwAACQAdAAAABdDiyP/x/5kAAAAAAAAOACEARQUAJQAAAAkIAAAAMOer+2BCAD0AHRMAEgAyACQBAAACAAAAGQcAABZEBSoAABILAAAAABJCAEsACQonABcAKy4AACkPAAASB0MJABgsAB5OBQAAAAAAAAAAEwAYEwAAKQAtAAAdFTMJABwAAAAABwBDAA=="
+      },
+      "target_id": "seed31-val-p050-i41126-d0-o3"
+    },
+    "digit1": {
+      "history": {
+        "irn_exp": {
+          "classification": "converged",
+          "common_residual_final": 0.0002065696692417654,
+          "descent_steps": 12,
+          "history": [
+            {
+              "common_residual": 18.611355176590017,
+              "iteration": 0,
+              "local_iteration": 0,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 10.007444065442975,
+              "iteration": 1,
+              "local_iteration": 1,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 6.0746949199769595,
+              "iteration": 2,
+              "local_iteration": 2,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 4.266192880716234,
+              "iteration": 3,
+              "local_iteration": 3,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 2.85833765890136,
+              "iteration": 4,
+              "local_iteration": 4,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 2.2605750270501237,
+              "iteration": 5,
+              "local_iteration": 5,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 0.9996453274961044,
+              "iteration": 6,
+              "local_iteration": 6,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 0.8304242635336033,
+              "iteration": 7,
+              "local_iteration": 7,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 0.9709358728488471,
+              "iteration": 8,
+              "local_iteration": 8,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 0.9310930885694517,
+              "iteration": 9,
+              "local_iteration": 9,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 1.0423535779588082,
+              "iteration": 10,
+              "local_iteration": 10,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 0.416552024419306,
+              "iteration": 11,
+              "local_iteration": 11,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 0.16505463511589943,
+              "iteration": 12,
+              "local_iteration": 0,
+              "stage": "newton_suffix"
+            },
+            {
+              "common_residual": 0.033542775235070155,
+              "iteration": 13,
+              "local_iteration": 1,
+              "stage": "newton_suffix"
+            },
+            {
+              "common_residual": 0.029038592725465134,
+              "iteration": 14,
+              "local_iteration": 2,
+              "stage": "newton_suffix"
+            },
+            {
+              "common_residual": 0.00321814263473184,
+              "iteration": 15,
+              "local_iteration": 3,
+              "stage": "newton_suffix"
+            },
+            {
+              "common_residual": 0.0002065696692417654,
+              "iteration": 16,
+              "local_iteration": 4,
+              "stage": "newton_suffix"
+            }
+          ],
+          "newton_started": true,
+          "newton_steps": 4,
+          "num_steps": 16,
+          "objective_final": 108.29811649978954,
+          "status": "residual_tolerance",
+          "switch_step": 12
+        },
+        "irn_iso": {
+          "classification": "converged",
+          "common_residual_final": 0.00021028792937975645,
+          "descent_steps": 12,
+          "history": [
+            {
+              "common_residual": 18.611355176590017,
+              "iteration": 0,
+              "local_iteration": 0,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 10.007444065442975,
+              "iteration": 1,
+              "local_iteration": 1,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 6.0746949199769595,
+              "iteration": 2,
+              "local_iteration": 2,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 4.266192880716234,
+              "iteration": 3,
+              "local_iteration": 3,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 2.85833765890136,
+              "iteration": 4,
+              "local_iteration": 4,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 2.2605750270501237,
+              "iteration": 5,
+              "local_iteration": 5,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 0.9996453274961044,
+              "iteration": 6,
+              "local_iteration": 6,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 0.8304242635336033,
+              "iteration": 7,
+              "local_iteration": 7,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 0.9709358728488471,
+              "iteration": 8,
+              "local_iteration": 8,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 0.9310930885694517,
+              "iteration": 9,
+              "local_iteration": 9,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 1.0423535779588082,
+              "iteration": 10,
+              "local_iteration": 10,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 0.416552024419306,
+              "iteration": 11,
+              "local_iteration": 11,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 0.16505463511589943,
+              "iteration": 12,
+              "local_iteration": 0,
+              "stage": "newton_suffix"
+            },
+            {
+              "common_residual": 0.033099592514542864,
+              "iteration": 13,
+              "local_iteration": 1,
+              "stage": "newton_suffix"
+            },
+            {
+              "common_residual": 0.030373013270508172,
+              "iteration": 14,
+              "local_iteration": 2,
+              "stage": "newton_suffix"
+            },
+            {
+              "common_residual": 0.0031225501163367345,
+              "iteration": 15,
+              "local_iteration": 3,
+              "stage": "newton_suffix"
+            },
+            {
+              "common_residual": 0.00021028792937975645,
+              "iteration": 16,
+              "local_iteration": 4,
+              "stage": "newton_suffix"
+            }
+          ],
+          "newton_started": true,
+          "newton_steps": 4,
+          "num_steps": 16,
+          "objective_final": 108.29816112592975,
+          "status": "residual_tolerance",
+          "switch_step": 12
+        },
+        "rd_rn": {
+          "classification": "failed",
+          "common_residual_final": 3.1514920938309285,
+          "descent_steps": 100,
+          "history": [
+            {
+              "common_residual": 18.611355176590017,
+              "iteration": 0,
+              "local_iteration": 0,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 10.977745028312311,
+              "iteration": 1,
+              "local_iteration": 1,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 7.6111331134844935,
+              "iteration": 2,
+              "local_iteration": 2,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 6.862056572874495,
+              "iteration": 3,
+              "local_iteration": 3,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 7.022929236534744,
+              "iteration": 4,
+              "local_iteration": 4,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 6.288721935638888,
+              "iteration": 5,
+              "local_iteration": 5,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 6.815218433380606,
+              "iteration": 6,
+              "local_iteration": 6,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 7.05265975020871,
+              "iteration": 7,
+              "local_iteration": 7,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 6.361031963135578,
+              "iteration": 8,
+              "local_iteration": 8,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 5.483823455914741,
+              "iteration": 9,
+              "local_iteration": 9,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 5.298146282722796,
+              "iteration": 10,
+              "local_iteration": 10,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 4.490232282080309,
+              "iteration": 11,
+              "local_iteration": 11,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 5.003136548716474,
+              "iteration": 12,
+              "local_iteration": 12,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 4.39841275945741,
+              "iteration": 13,
+              "local_iteration": 13,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 4.2317469268463554,
+              "iteration": 14,
+              "local_iteration": 14,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 4.017806078116167,
+              "iteration": 15,
+              "local_iteration": 15,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 4.113730083883388,
+              "iteration": 16,
+              "local_iteration": 16,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 3.7643442208853592,
+              "iteration": 17,
+              "local_iteration": 17,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 3.9870653408434857,
+              "iteration": 18,
+              "local_iteration": 18,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 3.695685014237749,
+              "iteration": 19,
+              "local_iteration": 19,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 3.6944320192413476,
+              "iteration": 20,
+              "local_iteration": 20,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 3.686774178801838,
+              "iteration": 21,
+              "local_iteration": 21,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 3.6014127348762752,
+              "iteration": 22,
+              "local_iteration": 22,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 3.696305570145413,
+              "iteration": 23,
+              "local_iteration": 23,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 3.5853238390865725,
+              "iteration": 24,
+              "local_iteration": 24,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 3.634259371248455,
+              "iteration": 25,
+              "local_iteration": 25,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 3.585212098593367,
+              "iteration": 26,
+              "local_iteration": 26,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 3.4836833133089073,
+              "iteration": 27,
+              "local_iteration": 27,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 3.3761136958161693,
+              "iteration": 28,
+              "local_iteration": 28,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 3.2861514887142644,
+              "iteration": 29,
+              "local_iteration": 29,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 3.2182299304152377,
+              "iteration": 30,
+              "local_iteration": 30,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 3.2268794047561102,
+              "iteration": 31,
+              "local_iteration": 31,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 3.1803384379136648,
+              "iteration": 32,
+              "local_iteration": 32,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 3.1374575210793436,
+              "iteration": 33,
+              "local_iteration": 33,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 3.076005218110404,
+              "iteration": 34,
+              "local_iteration": 34,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 3.0599760041663493,
+              "iteration": 35,
+              "local_iteration": 35,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 2.995567050239554,
+              "iteration": 36,
+              "local_iteration": 36,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 3.0013413343775333,
+              "iteration": 37,
+              "local_iteration": 37,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 2.936569075299867,
+              "iteration": 38,
+              "local_iteration": 38,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 2.9606718559590526,
+              "iteration": 39,
+              "local_iteration": 39,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 2.8981552937871733,
+              "iteration": 40,
+              "local_iteration": 40,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 2.936704813914432,
+              "iteration": 41,
+              "local_iteration": 41,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 2.875932113986704,
+              "iteration": 42,
+              "local_iteration": 42,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 2.9249275401374066,
+              "iteration": 43,
+              "local_iteration": 43,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 2.8683043206403123,
+              "iteration": 44,
+              "local_iteration": 44,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 2.927872428579618,
+              "iteration": 45,
+              "local_iteration": 45,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 2.8793844951647505,
+              "iteration": 46,
+              "local_iteration": 46,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 2.9524118427088477,
+              "iteration": 47,
+              "local_iteration": 47,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 2.914345429652132,
+              "iteration": 48,
+              "local_iteration": 48,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 3.0055626574836083,
+              "iteration": 49,
+              "local_iteration": 49,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 2.978164469710134,
+              "iteration": 50,
+              "local_iteration": 50,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 3.094607176885394,
+              "iteration": 51,
+              "local_iteration": 51,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 3.076204828664623,
+              "iteration": 52,
+              "local_iteration": 52,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 3.222660741996898,
+              "iteration": 53,
+              "local_iteration": 53,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 3.2082790400836925,
+              "iteration": 54,
+              "local_iteration": 54,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 3.3732454716311784,
+              "iteration": 55,
+              "local_iteration": 55,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 3.350949088723981,
+              "iteration": 56,
+              "local_iteration": 56,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 3.500900507136101,
+              "iteration": 57,
+              "local_iteration": 57,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 3.4521230460713377,
+              "iteration": 58,
+              "local_iteration": 58,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 3.5575131306097516,
+              "iteration": 59,
+              "local_iteration": 59,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 3.4865091851213297,
+              "iteration": 60,
+              "local_iteration": 60,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 3.5519203888738664,
+              "iteration": 61,
+              "local_iteration": 61,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 3.4743053769501513,
+              "iteration": 62,
+              "local_iteration": 62,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 3.533131599198365,
+              "iteration": 63,
+              "local_iteration": 63,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 3.4431855939981055,
+              "iteration": 64,
+              "local_iteration": 64,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 3.509185317573916,
+              "iteration": 65,
+              "local_iteration": 65,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 3.4231627531228463,
+              "iteration": 66,
+              "local_iteration": 66,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 3.4814872705920683,
+              "iteration": 67,
+              "local_iteration": 67,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 3.4221801265210283,
+              "iteration": 68,
+              "local_iteration": 68,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 3.453564364104431,
+              "iteration": 69,
+              "local_iteration": 69,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 3.4480158770104103,
+              "iteration": 70,
+              "local_iteration": 70,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 3.2790714204394718,
+              "iteration": 71,
+              "local_iteration": 71,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 3.4574754620431665,
+              "iteration": 72,
+              "local_iteration": 72,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 3.3049615476029977,
+              "iteration": 73,
+              "local_iteration": 73,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 3.416825145739989,
+              "iteration": 74,
+              "local_iteration": 74,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 3.4693143540397626,
+              "iteration": 75,
+              "local_iteration": 75,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 3.653001033897861,
+              "iteration": 76,
+              "local_iteration": 76,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 3.6475501300924655,
+              "iteration": 77,
+              "local_iteration": 77,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 4.001861376864557,
+              "iteration": 78,
+              "local_iteration": 78,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 3.8045420740935225,
+              "iteration": 79,
+              "local_iteration": 79,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 4.25463698283186,
+              "iteration": 80,
+              "local_iteration": 80,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 3.9667638895985,
+              "iteration": 81,
+              "local_iteration": 81,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 4.537823197825094,
+              "iteration": 82,
+              "local_iteration": 82,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 4.118454809721739,
+              "iteration": 83,
+              "local_iteration": 83,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 4.356022272039862,
+              "iteration": 84,
+              "local_iteration": 84,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 4.137921537030167,
+              "iteration": 85,
+              "local_iteration": 85,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 4.325373351146671,
+              "iteration": 86,
+              "local_iteration": 86,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 4.277887511199774,
+              "iteration": 87,
+              "local_iteration": 87,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 4.303189588703983,
+              "iteration": 88,
+              "local_iteration": 88,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 4.182700532031011,
+              "iteration": 89,
+              "local_iteration": 89,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 4.260393472775965,
+              "iteration": 90,
+              "local_iteration": 90,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 4.121591530962208,
+              "iteration": 91,
+              "local_iteration": 91,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 4.375450286508175,
+              "iteration": 92,
+              "local_iteration": 92,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 4.156779674618868,
+              "iteration": 93,
+              "local_iteration": 93,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 4.166693429580754,
+              "iteration": 94,
+              "local_iteration": 94,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 4.362471823600455,
+              "iteration": 95,
+              "local_iteration": 95,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 3.954214627007931,
+              "iteration": 96,
+              "local_iteration": 96,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 3.5398737731165406,
+              "iteration": 97,
+              "local_iteration": 97,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 3.358294495534661,
+              "iteration": 98,
+              "local_iteration": 98,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 3.29194910771355,
+              "iteration": 99,
+              "local_iteration": 99,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 3.1514920938309285,
+              "iteration": 100,
+              "local_iteration": 100,
+              "stage": "descent_prefix"
+            }
+          ],
+          "newton_started": false,
+          "newton_steps": 0,
+          "num_steps": 100,
+          "objective_final": 117.19950126941936,
+          "status": "warm_start_budget_exhausted",
+          "switch_step": null
+        }
+      },
+      "native_sha256": {
+        "baseline.png": "e2399b05ab43addc7ebd4a8e2ff51cd998a0d1187c41c303facf0c93c7345366",
+        "clean.png": "ac861abe1929b2a6ed0e09095c64f5f6d647a7061403d39310e13a09cfe6b848",
+        "exp-irn.png": "5c30cb45c41261fb3344c099af5335f9f6bd471698ef1cc40e486b8f1a7fd3ec",
+        "iso-irn.png": "5c30cb45c41261fb3344c099af5335f9f6bd471698ef1cc40e486b8f1a7fd3ec",
+        "noisy.png": "8902115054a94a7ad23dea5b7c1c4d255b19c23f4a338be4ec66e345b50f9936"
+      },
+      "rasters": {
+        "baseline.png": "AAAAAQAAAAAAAAAAAAAAAAAAAQABAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEAAQAAAAEAAAAAAAUAAQAAAAAAAAAAAQECAAEBAAAAAAAAAAAAAAICBQEBAAAAAAAAAAAAAAAAAgEAAAABAAAAAC4RFAABAAAAAAAAAABhMAgHAQEBAQAAAQAAAAQUGwEAAAAAAAAAAApL5/+GBwAAAQAAAAABAAUACgAAAAAAAAEAAghNifXIMgAAAAEAAAAAAAACBQAAAAAAAAAABQA2rfCjsQAAAAIBAAABAQAABgEBAAAAAAAABAAEQv/Vy6UKBAAAAQEAAQAABAADAgAEAAIADgAIbP//yIQACAQAAAABAQAAAQAHAAACAAEADgATCdL/92IPAAEDAAAAAQAAAAACAAAAAAAADQAIClb//eMIAAAAAAIBAAACAAEAAQAAAAAACAAOAGn//84AAAMAAAAAAAMBAQAAAAAAAAAAAAAKABL2//8AAAEAAAABAAECAQAAAAAAAAAAAAAGAAiN//9hAAQAAAADAAMAAgIBAAABAAAAAQAKAARp///3EQIAAAAIAAgBAQAAAgAAAAAAAAAEAAUGo//gVAEABAAJAA0AAgAAAQEAAAAAAAAAAAsUKOzn5h4HBAAJABAADgYBAwAAAAAAAAAAAAQAIcLn0ox2DwABAAQACAQBAQEBAAAAAAAAAAEAADP//5I4BAACAAMADQAAAgIAAAAAAAAAAAAAAQCy//SeBQAAAAQACgAEAwADAQECAAAAAAAAAgNu9vT/WQAKAAAAAwANAAEAAQAAAAAAAAAAAQEFdv3/2Q0EAAAABQAJAAAAAQMAAQEAAAABAQEAAND/688OAAAACgALAAsEAAcCAAACAAAAAAEAAACJ7dYSAAMADgANAA4HBAACAgAAAQAAAAEBAAAAAB4ICgIABwAOAA8ABQUCAAAAAQMAAAAAAQAAAAIBAwMAAAAEAAcACAYAAAAAAQAAAAAAAAAAAQAAAgIBAAABAAEAAQEAAAAAAAABAg==",
+        "clean.png": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABa3NwZAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD1k2v39MAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAZ/f39/TAAAAAAAAAAAAAAAAAAAAAAAAAAAAADf/398qoQAAAAAAAAAAAAAAAAAAAAAAAAAAAAZP39vTcAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAOL98zwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAMX+/bAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAF/8/+gOAAAAAAAAAAAAAAAAAAAAAAAAAAAAACrl/flJAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACb/f1/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAACV///5OwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAH0v39PwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAW/397goAAAAAAAAAAAAAAAAAAAAAAAAAAAAADM39/UAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAFr9/bgHAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA7K/f2cAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACT/f39nAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAqf39/W8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAKn9/X0EAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACp4GIDAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+        "exp-irn.png": "AAAAAAABAAAAAAAAAAAAAAAAAQABAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQEBAAAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAABAAAAAQEAAAAAAAAAAAAACAECAAAAAAAAAAIsFwMHAAEBAAAAAAAAAAAACwIJAgEAAgAAAAQu6vhhBAAAAQAAAAAAAAAAIAkGAAAAAgAAAQVCs/73UAAAAAEAAAAAAAAADiQKAAAAAAAAAAAHnf/ZyQgAAAEBAAAAAQAABQMeAAAAAAAAAQAAd///2JwBAgAAAAAAAAAAAQAGAAAAAAAAAAAAJv//ukQNAgEBAAAAAAAAAAADAAAAAAAAAAAEAOz77kQCAQEAAAAAAAAAAAACAAAAAAAAAAAAAIH//9wAAAAAAAAAAAAAAAAAAAAAAAAAAAAEAEv///8uAAAAAAAAAAAAAAAAAAEAAAAAAAAGAAjU//8rBgAAAAAAAQAAAAAAAAAAAAAAAAACAAGk//+QBwAAAAAAAAEAAQAAAAAAAAAAAAAAAABX///UBgAAAAAAAAEAAQAAAAAAAAAAAAAAAAMSz//7OwUAAgAAAAAAAgIAAAEAAAAAAAAAAQMTK8f86BQAAQADAAAAAwQBAgAAAAAAAAAAAAEBD6zs2ZUCBgADAAIAAAAAAwEAAAAAAAAAAAAAAETa8r4dAgACBQQAAAUABQACAQAAAAAAAAAAABup9ebAJQEAAAEHAQcEBAACAQEAAAAAAAABAQM++PPsZSoAAAABAAoGCAAAAAEBAAAAAAABAQAAh///22UAAAAAAAIAAwACAAEAAQAAAAAAAAAAAJb/+54FAAAAAAAAAAACAQAAAQEBAAAAAAEBAgBNvG4HAgAAAQEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQEAAAAAAQAAAAEAAQAAAAEAAAAAAAAAAAACAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAABAAAAAAAAAA==",
+        "iso-irn.png": "AAAAAAABAAAAAAAAAAAAAAAAAQABAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQEBAAAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAABAAAAAQEAAAAAAAAAAAAACAECAAAAAAAAAAIsFwMHAAEBAAAAAAAAAAAACwIJAgEAAgAAAAQu6vhhBAAAAQAAAAAAAAAAIAkGAAAAAgAAAQVCs/73UAAAAAEAAAAAAAAADiQKAAAAAAAAAAAHnf/ZyQgAAAEBAAAAAQAABQMeAAAAAAAAAQAAd///2JwBAgAAAAAAAAAAAQAGAAAAAAAAAAAAJv//ukQNAgEBAAAAAAAAAAADAAAAAAAAAAAEAOz77kQCAQEAAAAAAAAAAAACAAAAAAAAAAAAAIH//9wAAAAAAAAAAAAAAAAAAAAAAAAAAAAEAEv///8uAAAAAAAAAAAAAAAAAAEAAAAAAAAGAAjU//8rBgAAAAAAAQAAAAAAAAAAAAAAAAACAAGk//+QBwAAAAAAAAEAAQAAAAAAAAAAAAAAAABX///UBgAAAAAAAAEAAQAAAAAAAAAAAAAAAAMSz//7OwUAAgAAAAAAAgIAAAEAAAAAAAAAAQMTK8f86BQAAQADAAAAAwQBAgAAAAAAAAAAAAEBD6zs2ZUCBgADAAIAAAAAAwEAAAAAAAAAAAAAAETa8r4dAgACBQQAAAUABQACAQAAAAAAAAAAABup9ebAJQEAAAEHAQcEBAACAQEAAAAAAAABAQM++PPsZSoAAAABAAoGCAAAAAEBAAAAAAABAQAAh///22UAAAAAAAIAAwACAAEAAQAAAAAAAAAAAJb/+54FAAAAAAAAAAACAQAAAQEBAAAAAAEBAgBNvG4HAgAAAQEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQEAAAAAAQAAAAEAAQAAAAEAAAAAAAAAAAACAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAABAAAAAAAAAA==",
+        "noisy.png": "BgAAGyAiACMABk5jHgAuAB4NAAAAKQAhKAAAAAAAOAUAAABHAR0QFQAvAAAMDzALGwATBRsDAABLEwAQAAIAAAAAAAQAT1wVABEAKQAQNQAJKwAOMAARBAAAEAAAAAtmABUAIhMsIgAEAAAAAA4AAAAIAAAGHBouElMAABgAPTMbADI4HwBFAAAAABMpAABaAI5vAEYAAAAAAAcpLQhL0P8ADTQAABoAABkqAAsAAAApRgAACQAATBMPkP/vaQALAAAAAAZHAAADJCIBAAAWAAgAAB0xufHZ/wB7AAAADgAMAAAaEBkAKCEKABUBAgBvL////9YiADIADwEjABoPQQA9AAAkGQAAAAAASP//yR8FEgAAAAAKAAA/AAAAAAAAEgAAAAAAALX/5jgAAEgAAAA+QQAARQAuADIADwAAAAAAH4Px2dYCPCEAAC0AAAAeAABAAA8AABMmFgAqKWb///gIeCofAAAAEQAWAE0ADwAqAAAAAgAMDQDN//9+AAAIGgAAABMjGS4AAAAuAAAAAgAAAACg//9jAAgiACoHPwAAAAAAMAAACwAVAAsCLRN/4v/qEAAAAAAGAAQAABUrEgAAAAAASQtYAAAApsH/UgADCBIAAEAAQhIAJScjTgAfAAAACgAnN//l/xAAAAAAAAAmBwAWAAAAAABIWQAzAAAAAJT/nW8AAAUAAAAOAAkTAA8AEgAAGwAAAAAYQD7u7LgACQBOAAIAJyYAAFkAABsIF0VKCCsAAAa8i/+6BhATAD8MAAAADQAAIQAAAAAMAAxcAA6B///1hxwAAFgAAAAqDiUYAEEAADgZAAAAAAYARcnz+UYoHQAEAAAAEQAAQgAXBAQjNAAAAR8gHo3//3onGgAfMQASABcAAAAAP0I8Dw4AAAAASADHykkAHwMAAAAAIwgNKA4AAAABBB1GAAAAAAAAJhEAACcAHQAAMgcATQAAARtaAAAAKUIAAAAAOi8AAQAiABMAADIGAQAtAAAOAAAAGBoAABIAABMRHiIRGikADSpqAA4AIAAIAAsAJA=="
+      },
+      "target_id": "seed31-val-p003-i33433-d1-o2"
+    },
+    "digit8": {
+      "history": {
+        "irn_exp": {
+          "classification": "converged",
+          "common_residual_final": 0.0019113642293662467,
+          "descent_steps": 27,
+          "history": [
+            {
+              "common_residual": 14.067742753294457,
+              "iteration": 0,
+              "local_iteration": 0,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 8.62201176492159,
+              "iteration": 1,
+              "local_iteration": 1,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 6.78836273389454,
+              "iteration": 2,
+              "local_iteration": 2,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 3.8274379104649046,
+              "iteration": 3,
+              "local_iteration": 3,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 6.122490385339043,
+              "iteration": 4,
+              "local_iteration": 4,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 4.509048028991355,
+              "iteration": 5,
+              "local_iteration": 5,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 2.7968167640136534,
+              "iteration": 6,
+              "local_iteration": 6,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 2.571851474658586,
+              "iteration": 7,
+              "local_iteration": 7,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 2.495248826271466,
+              "iteration": 8,
+              "local_iteration": 8,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 1.5740079804464848,
+              "iteration": 9,
+              "local_iteration": 9,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 1.146135536468713,
+              "iteration": 10,
+              "local_iteration": 10,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 0.9895725942689475,
+              "iteration": 11,
+              "local_iteration": 11,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 0.9309754088785788,
+              "iteration": 12,
+              "local_iteration": 12,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 0.7479020529791301,
+              "iteration": 13,
+              "local_iteration": 13,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 0.8737920778032913,
+              "iteration": 14,
+              "local_iteration": 14,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 0.7584926982486637,
+              "iteration": 15,
+              "local_iteration": 15,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 0.6784423918898044,
+              "iteration": 16,
+              "local_iteration": 16,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 0.7047841374775408,
+              "iteration": 17,
+              "local_iteration": 17,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 0.9833360877889565,
+              "iteration": 18,
+              "local_iteration": 18,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 0.9335141710005034,
+              "iteration": 19,
+              "local_iteration": 19,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 0.8451216223888377,
+              "iteration": 20,
+              "local_iteration": 20,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 0.9561928407778073,
+              "iteration": 21,
+              "local_iteration": 21,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 1.1249275721300855,
+              "iteration": 22,
+              "local_iteration": 22,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 0.4356085699186838,
+              "iteration": 23,
+              "local_iteration": 23,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 0.43488977385611843,
+              "iteration": 24,
+              "local_iteration": 24,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 0.62872089130174,
+              "iteration": 25,
+              "local_iteration": 25,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 0.364182234435598,
+              "iteration": 26,
+              "local_iteration": 26,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 0.23004325525707528,
+              "iteration": 27,
+              "local_iteration": 0,
+              "stage": "newton_suffix"
+            },
+            {
+              "common_residual": 0.10311766016253919,
+              "iteration": 28,
+              "local_iteration": 1,
+              "stage": "newton_suffix"
+            },
+            {
+              "common_residual": 0.0019113642293662467,
+              "iteration": 29,
+              "local_iteration": 2,
+              "stage": "newton_suffix"
+            }
+          ],
+          "newton_started": true,
+          "newton_steps": 2,
+          "num_steps": 29,
+          "objective_final": 166.7390922429895,
+          "status": "residual_tolerance",
+          "switch_step": 27
+        },
+        "irn_iso": {
+          "classification": "converged",
+          "common_residual_final": 0.001739712993080731,
+          "descent_steps": 27,
+          "history": [
+            {
+              "common_residual": 14.067742753294457,
+              "iteration": 0,
+              "local_iteration": 0,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 8.62201176492159,
+              "iteration": 1,
+              "local_iteration": 1,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 6.78836273389454,
+              "iteration": 2,
+              "local_iteration": 2,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 3.8274379104649046,
+              "iteration": 3,
+              "local_iteration": 3,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 6.122490385339043,
+              "iteration": 4,
+              "local_iteration": 4,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 4.509048028991355,
+              "iteration": 5,
+              "local_iteration": 5,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 2.7968167640136534,
+              "iteration": 6,
+              "local_iteration": 6,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 2.571851474658586,
+              "iteration": 7,
+              "local_iteration": 7,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 2.495248826271466,
+              "iteration": 8,
+              "local_iteration": 8,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 1.5740079804464848,
+              "iteration": 9,
+              "local_iteration": 9,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 1.146135536468713,
+              "iteration": 10,
+              "local_iteration": 10,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 0.9895725942689475,
+              "iteration": 11,
+              "local_iteration": 11,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 0.9309754088785788,
+              "iteration": 12,
+              "local_iteration": 12,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 0.7479020529791301,
+              "iteration": 13,
+              "local_iteration": 13,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 0.8737920778032913,
+              "iteration": 14,
+              "local_iteration": 14,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 0.7584926982486637,
+              "iteration": 15,
+              "local_iteration": 15,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 0.6784423918898044,
+              "iteration": 16,
+              "local_iteration": 16,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 0.7047841374775408,
+              "iteration": 17,
+              "local_iteration": 17,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 0.9833360877889565,
+              "iteration": 18,
+              "local_iteration": 18,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 0.9335141710005034,
+              "iteration": 19,
+              "local_iteration": 19,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 0.8451216223888377,
+              "iteration": 20,
+              "local_iteration": 20,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 0.9561928407778073,
+              "iteration": 21,
+              "local_iteration": 21,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 1.1249275721300855,
+              "iteration": 22,
+              "local_iteration": 22,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 0.4356085699186838,
+              "iteration": 23,
+              "local_iteration": 23,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 0.43488977385611843,
+              "iteration": 24,
+              "local_iteration": 24,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 0.62872089130174,
+              "iteration": 25,
+              "local_iteration": 25,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 0.364182234435598,
+              "iteration": 26,
+              "local_iteration": 26,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 0.23004325525707528,
+              "iteration": 27,
+              "local_iteration": 0,
+              "stage": "newton_suffix"
+            },
+            {
+              "common_residual": 0.11039812843209675,
+              "iteration": 28,
+              "local_iteration": 1,
+              "stage": "newton_suffix"
+            },
+            {
+              "common_residual": 0.001739712993080731,
+              "iteration": 29,
+              "local_iteration": 2,
+              "stage": "newton_suffix"
+            }
+          ],
+          "newton_started": true,
+          "newton_steps": 2,
+          "num_steps": 29,
+          "objective_final": 166.73924423740058,
+          "status": "residual_tolerance",
+          "switch_step": 27
+        },
+        "rd_rn": {
+          "classification": "converged",
+          "common_residual_final": 0.00010714637824788865,
+          "descent_steps": 95,
+          "history": [
+            {
+              "common_residual": 14.067742753294457,
+              "iteration": 0,
+              "local_iteration": 0,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 9.406300856129905,
+              "iteration": 1,
+              "local_iteration": 1,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 13.475980213795506,
+              "iteration": 2,
+              "local_iteration": 2,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 7.465063912607863,
+              "iteration": 3,
+              "local_iteration": 3,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 11.318104794756886,
+              "iteration": 4,
+              "local_iteration": 4,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 8.94997396084122,
+              "iteration": 5,
+              "local_iteration": 5,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 8.557131149578302,
+              "iteration": 6,
+              "local_iteration": 6,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 8.435863714489686,
+              "iteration": 7,
+              "local_iteration": 7,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 8.345632391701022,
+              "iteration": 8,
+              "local_iteration": 8,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 7.916435641629925,
+              "iteration": 9,
+              "local_iteration": 9,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 6.527165599929765,
+              "iteration": 10,
+              "local_iteration": 10,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 7.213544133573446,
+              "iteration": 11,
+              "local_iteration": 11,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 5.834145242451861,
+              "iteration": 12,
+              "local_iteration": 12,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 5.514335879973827,
+              "iteration": 13,
+              "local_iteration": 13,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 5.533404859243838,
+              "iteration": 14,
+              "local_iteration": 14,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 4.582571665013327,
+              "iteration": 15,
+              "local_iteration": 15,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 4.9211098197906376,
+              "iteration": 16,
+              "local_iteration": 16,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 4.044281547942904,
+              "iteration": 17,
+              "local_iteration": 17,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 4.150138566305279,
+              "iteration": 18,
+              "local_iteration": 18,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 3.8113468545710165,
+              "iteration": 19,
+              "local_iteration": 19,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 3.6282566655801416,
+              "iteration": 20,
+              "local_iteration": 20,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 3.568729083714467,
+              "iteration": 21,
+              "local_iteration": 21,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 3.3375485431219856,
+              "iteration": 22,
+              "local_iteration": 22,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 3.2066382361455226,
+              "iteration": 23,
+              "local_iteration": 23,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 3.04705818468764,
+              "iteration": 24,
+              "local_iteration": 24,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 2.969040227979656,
+              "iteration": 25,
+              "local_iteration": 25,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 2.843487321411409,
+              "iteration": 26,
+              "local_iteration": 26,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 2.7703665741868906,
+              "iteration": 27,
+              "local_iteration": 27,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 2.649654171434457,
+              "iteration": 28,
+              "local_iteration": 28,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 2.561981725790233,
+              "iteration": 29,
+              "local_iteration": 29,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 2.471961153450727,
+              "iteration": 30,
+              "local_iteration": 30,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 2.3697918260397817,
+              "iteration": 31,
+              "local_iteration": 31,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 2.341137528385929,
+              "iteration": 32,
+              "local_iteration": 32,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 2.2284379292480674,
+              "iteration": 33,
+              "local_iteration": 33,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 2.2511023350376926,
+              "iteration": 34,
+              "local_iteration": 34,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 1.5347519141471146,
+              "iteration": 35,
+              "local_iteration": 35,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 1.6234044237594496,
+              "iteration": 36,
+              "local_iteration": 36,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 1.3269536357531417,
+              "iteration": 37,
+              "local_iteration": 37,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 1.3060210218639554,
+              "iteration": 38,
+              "local_iteration": 38,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 1.1809525383434036,
+              "iteration": 39,
+              "local_iteration": 39,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 1.2037663882939895,
+              "iteration": 40,
+              "local_iteration": 40,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 1.100637454552809,
+              "iteration": 41,
+              "local_iteration": 41,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 1.1246360127967276,
+              "iteration": 42,
+              "local_iteration": 42,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 1.043924087276777,
+              "iteration": 43,
+              "local_iteration": 43,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 1.0972325951945616,
+              "iteration": 44,
+              "local_iteration": 44,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 1.1677336217672876,
+              "iteration": 45,
+              "local_iteration": 45,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 1.0268724531382574,
+              "iteration": 46,
+              "local_iteration": 46,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 1.1760326894070188,
+              "iteration": 47,
+              "local_iteration": 47,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 0.9351566538968388,
+              "iteration": 48,
+              "local_iteration": 48,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 0.9254568373105415,
+              "iteration": 49,
+              "local_iteration": 49,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 0.8651288128241644,
+              "iteration": 50,
+              "local_iteration": 50,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 0.8444649536811937,
+              "iteration": 51,
+              "local_iteration": 51,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 0.8862364230510248,
+              "iteration": 52,
+              "local_iteration": 52,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 0.7801718722494521,
+              "iteration": 53,
+              "local_iteration": 53,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 0.7797511543230045,
+              "iteration": 54,
+              "local_iteration": 54,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 0.7587363429067094,
+              "iteration": 55,
+              "local_iteration": 55,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 0.7960594846896784,
+              "iteration": 56,
+              "local_iteration": 56,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 0.7129290675314071,
+              "iteration": 57,
+              "local_iteration": 57,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 0.7115469712764673,
+              "iteration": 58,
+              "local_iteration": 58,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 0.6928876422340642,
+              "iteration": 59,
+              "local_iteration": 59,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 0.7250768940189669,
+              "iteration": 60,
+              "local_iteration": 60,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 0.6549368560210775,
+              "iteration": 61,
+              "local_iteration": 61,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 0.6538391211745869,
+              "iteration": 62,
+              "local_iteration": 62,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 0.6369263851221986,
+              "iteration": 63,
+              "local_iteration": 63,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 0.6654794977204367,
+              "iteration": 64,
+              "local_iteration": 64,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 0.604368584228119,
+              "iteration": 65,
+              "local_iteration": 65,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 0.6425150671870791,
+              "iteration": 66,
+              "local_iteration": 66,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 0.5720213913657715,
+              "iteration": 67,
+              "local_iteration": 67,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 0.5740896297387782,
+              "iteration": 68,
+              "local_iteration": 68,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 0.5605942718632912,
+              "iteration": 69,
+              "local_iteration": 69,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 0.5444618165446444,
+              "iteration": 70,
+              "local_iteration": 70,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 0.5656855708086616,
+              "iteration": 71,
+              "local_iteration": 71,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 0.49729090137064424,
+              "iteration": 72,
+              "local_iteration": 72,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 0.48330870866413267,
+              "iteration": 73,
+              "local_iteration": 73,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 0.49512113190115725,
+              "iteration": 74,
+              "local_iteration": 74,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 0.46467187565436424,
+              "iteration": 75,
+              "local_iteration": 75,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 0.4734806660556076,
+              "iteration": 76,
+              "local_iteration": 76,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 0.44069359295842336,
+              "iteration": 77,
+              "local_iteration": 77,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 0.4536990883982631,
+              "iteration": 78,
+              "local_iteration": 78,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 0.41802461689480064,
+              "iteration": 79,
+              "local_iteration": 79,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 0.43545412477160456,
+              "iteration": 80,
+              "local_iteration": 80,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 0.3964580372421452,
+              "iteration": 81,
+              "local_iteration": 81,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 0.41900232826877976,
+              "iteration": 82,
+              "local_iteration": 82,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 0.37594782839446883,
+              "iteration": 83,
+              "local_iteration": 83,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 0.37680050781591756,
+              "iteration": 84,
+              "local_iteration": 84,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 0.36611227353331216,
+              "iteration": 85,
+              "local_iteration": 85,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 0.3844457831894875,
+              "iteration": 86,
+              "local_iteration": 86,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 0.34873122000818885,
+              "iteration": 87,
+              "local_iteration": 87,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 0.369576910316377,
+              "iteration": 88,
+              "local_iteration": 88,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 0.33044426679720545,
+              "iteration": 89,
+              "local_iteration": 89,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 0.3314519554353134,
+              "iteration": 90,
+              "local_iteration": 90,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 0.32183279032719625,
+              "iteration": 91,
+              "local_iteration": 91,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 0.33893865649830063,
+              "iteration": 92,
+              "local_iteration": 92,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 0.3062319924247166,
+              "iteration": 93,
+              "local_iteration": 93,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 0.3258483221104633,
+              "iteration": 94,
+              "local_iteration": 94,
+              "stage": "descent_prefix"
+            },
+            {
+              "common_residual": 0.29003448974432583,
+              "iteration": 95,
+              "local_iteration": 0,
+              "stage": "newton_suffix"
+            },
+            {
+              "common_residual": 0.09074929189796631,
+              "iteration": 96,
+              "local_iteration": 1,
+              "stage": "newton_suffix"
+            },
+            {
+              "common_residual": 0.004644017436628162,
+              "iteration": 97,
+              "local_iteration": 2,
+              "stage": "newton_suffix"
+            },
+            {
+              "common_residual": 0.00010714637824788865,
+              "iteration": 98,
+              "local_iteration": 3,
+              "stage": "newton_suffix"
+            }
+          ],
+          "newton_started": true,
+          "newton_steps": 3,
+          "num_steps": 98,
+          "objective_final": 180.8304578165293,
+          "status": "residual_tolerance",
+          "switch_step": 95
+        }
+      },
+      "native_sha256": {
+        "baseline.png": "ba68733223a7fd9fc4ed3cf72c402784ed6e8ab3e0053b4d44ea913918437048",
+        "clean.png": "85c62bcdc83052ce38d99995bc49f3f508563edef91951580df6dd5437c10da8",
+        "exp-irn.png": "8259454a7cfc3cda3f3ec91da6cec22860cfea300e36bcf788318f1f429004f5",
+        "iso-irn.png": "8259454a7cfc3cda3f3ec91da6cec22860cfea300e36bcf788318f1f429004f5",
+        "noisy.png": "b96f74d6cb272fc002fcc9798fb7097f51cadcade85e6eba8fdd895f26de3b5a"
+      },
+      "rasters": {
+        "baseline.png": "AQABAgAAAAAAAAABAgAAAgAAAwEBAAEBAwAAAgACAQICAAABAQIAAQAAAAACAQACAQACAQAAAQABAAEAAAEFBAcAAAABAAAAAAICAgAAAAECAAIAAAIAAAAEAAAAAAAAAAAAAAAFAQAAAAEBAwADAgMGAwAAEh4AAAAAAAAFAAASACc/OBAAAAQAAQIAAAIFAAwAAAAAAAAGACIAP4lrdSM8PgAEMQMCBAEFACAAAAEAAAAHAHqmy/+cAgEEGkRbOAEAAAAAARQAAAAAAQAGAA8O////AAAAAAAsuY0eAAACAQIPAAAAAAAAAAwAAfb/IgAAAD+N7541AAEBBAABAAAABAACAAIABS3qww0IAGrs5egaAAYCAQAAAAAEBgAAAAUAAwwmzIsUV0f//6BZAQQBAgEAAAA2FQ8OAAQABAAAcaD/mbV5bwQADAAAAAAAAAYACAACAAAAAQAEAFv//8oOABAAAAAABAEBAQEAAwkBAAAAAAARAATR9/1cAAIABAAAAAAAAQAAAwAEAAIACAAFEVIJSP9eAAkAAAACAwAAAgoABAAAAAAAAAAKAACPxf/8OQAAAAAGAAAAEAcBCgIAAAAADgACAAMCuvfo/ysQDgAAAAMBAAAAAAIDAAYABQAKAICz0K/X4OWjUwATAAsAAQAAAAAFAAEAAgAACxQZ///QqKnCTA0IAAAADQAAAAACAwEBAgACAAcCApL/24jjsU8YAAAAGAAIBwMAAAcAAQAEAAgBAgBNklh66sQUAAMACwAPAAAAAAANAAEBAAIABUj8/xsAhf9nAAsAAAANAAIAAAAAAAAAAAAAAEPl7KIAAP/WAAIADgAOAAkOAAAAAAwBAAABBAEb6dhZOf//aQMAAgAXABQCCBECAAAEAQABAAACAFyRhsz//0gFEgAFACsADBAAAAYAEAABAQAAAQMBBgAXWQYFAgIGAAkACgIDAAAABAAAAAAAAAIAAAIAAAAMAQEAAAcABBYAAAAAAhcBAQAAAAACAgEAAAAAAwIDAAUABAAAAAMGBgAAAA==",
+        "clean.png": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAcUOGJiRAUAAAAKpXIAAAAAAAAAAAAAAAAAABOc/v39/eNKAABSzKQGAAAAAAAAAAAAAAAAAAAg9P7imF0MAABn8sQSAAAAAAAAAAAAAAAAAAAAU/3TCwAAAA26/LsFAAAAAAAAAAAAAAAAAAAAAFP+0wAAAETC/qkZAAAAAAAAAAAAAAAAAAAAAABf/cYACnDs/Z8XAAAAAAAAAAAAAAAAAAAAAAAAcf20KKP9+XsGAAAAAAAAAAAAAAAAAAAAAAAAAIj99vP95UIAAAAAAAAAAAAAAAAAAAAAAAAAAACJ/v/7wCQAAAAAAAAAAAAAAAAAAAAAAAAAAAAArf3+dgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAXm/f9sQkAAAAAAAAAAAAAAAAAAAAAAAAAAAAAqv39/ZYAAAAAAAAAAAAAAAAAAAAAAAAAAAALpP/79f6WAAAAAAAAAAAAAAAAAAAAAAAAAAAAlP3+pk39igAAAAAAAAAAAAAAAAAAAAAAAAAAQOv9yRuP/TAAAAAAAAAAAAAAAAAAAAAAAAAAB8/95SQZ7s0AAAAAAAAAAAAAAAAAAAAAAAAAAGn+/kQCgPlaAAAAAAAAAAAAAAAAAAAAAAAAAACv/dAFOP22AAAAAAAAAAAAAAAAAAAAAAAAAAAAr/3CE+b0KgAAAAAAAAAAAAAAAAAAAAAAAAAAAID95rr+vgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+        "exp-irn.png": "AAAAAAAAAAAAAAAAAQAAAQAAAAAAAAAAAQAAAAABAAEAAAAAAgAAAAAAAAAAAAABAAEAAAAAAQAAAQEAAAIBAAAAAAAAAAAAAAEAAAIBAgECAAEAAAEAAAABAAACAAAAAAAAAAAAAAABAAICAgEBAQAAAQACAAEAAAAAAAABAAAGAAAFAAEGAgIBAgEAAQACAAIAAAAAAAACAAYARKFCKRMCCAMBAgEAAAAAAAcBAAAAAAADABhj7a7iwY/PPAAAAwEAAAAAAAABAAAAAAADAAQA5///YiJ+6bsjDQUHAAACAQAABQAAAAABAAYADP//UAAAdPb/rQUAAQAAAgAAAAAAAAAAAAMADTP/vwAMAOT+/3oQAAECAAAAAAAcAAIAAAEAAARi8YkAASv//3wIBgIAAQAAAAARAAICAAAAAgAAoMXMTiTv/7kLAAABAAABAAAAAAMBAAAAAAAAAEvn//bqvKwdCgAAAQEAAAAAAQEAAAAAAAAAAACK//H7oVoLAAECAAABAQEAAQAAAAAAAAAAAAAArvX3jAIFAAAAAQAAAAEAAAAAAAAAAAABAA1u0P/k/UUAAAQAAAABAAAAAgAAAAEAAgAEAAlM//Dcq2goAAMAAAAAAAABAQAAAAAAAAAAABUG2///4ruACQAAAAAAAAAAAAACAAAAAQADAgQAm+j5moapLgMAAAAAAAAAAAABAAAAAAAAAAAAALD4lTjo4TgHAAEAAQAAAAIAAAYAAAAAAAEGD0/AuyAd4+IfAAIAAAALAAADAAAEAAEBAAAAEGT+6DgGcv+eAAQAAwAEAAAAAQAAAAAAAAAAAEHq+eUhOP/+AAAACQAOAAcFAAAAAAMAAAAAAAAHo/Hwt////xIABAALAA4DAQIAAAAAAAAAAQABABA6fp3x/0QAAgAIAA8ACAQCAAAAAwAAAAAAAAEAAwABBg8MAwADAAUABwIAAAAAAQAAAAAAAAAAAAAAAAIBAAABAAEAAwUBBAECAAEBAAAAAAAAAAAAAAABAQEBAQEAAAAAAAIAAAAAAA==",
+        "iso-irn.png": "AAAAAAAAAAAAAAAAAQAAAQAAAAAAAAAAAQAAAAABAAEAAAAAAgAAAAAAAAAAAAABAAEAAAAAAQAAAQEAAAIBAAAAAAAAAAAAAAEAAAIBAgECAAEAAAEAAAABAAACAAAAAAAAAAAAAAABAAICAgEBAQAAAQACAAEAAAAAAAABAAAGAAAFAAEGAgIBAgEAAQACAAIAAAAAAAACAAYARKFCKRMCCAMBAgEAAAAAAAcBAAAAAAADABhj7a7iwY/PPAAAAwEAAAAAAAABAAAAAAADAAQA5///YiJ+6bsjDQUHAAACAQAABQAAAAABAAYADP//UAAAdPb/rQUAAQAAAgAAAAAAAAAAAAMADTP/vwAMAOT+/3oQAAECAAAAAAAcAAIAAAEAAARi8YkAASv//3wIBgIAAQAAAAARAAICAAAAAgAAoMXMTiTv/7kLAAABAAABAAAAAAMBAAAAAAAAAEvn//bqvKwdCgAAAQEAAAAAAQEAAAAAAAAAAACK//H7oVoLAAECAAABAQEAAQAAAAAAAAAAAAAArvX3jAIFAAAAAQAAAAEAAAAAAAAAAAABAA1u0P/k/UUAAAQAAAABAAAAAgAAAAEAAgAEAAlM//Dcq2goAAMAAAAAAAABAQAAAAAAAAAAABUG2///4ruACQAAAAAAAAAAAAACAAAAAQADAgQAm+j5moapLgMAAAAAAAAAAAABAAAAAAAAAAAAALD4lTjo4TgHAAEAAQAAAAIAAAYAAAAAAAEGD0/AuyAd4+IfAAIAAAALAAADAAAEAAEBAAAAEGT+6DgGcv+eAAQAAwAEAAAAAQAAAAAAAAAAAEHq+eUhOP/+AAAACQAOAAcFAAAAAAMAAAAAAAAHo/Hwt////xIABAALAA4DAQIAAAAAAAAAAQABABA6fp3x/0QAAgAIAA8ACAQCAAAAAwAAAAAAAAEAAwABBg8MAwADAAUABwIAAAAAAQAAAAAAAAAAAAAAAAIBAAABAAEAAwUBBAECAAEBAAAAAAAAAAAAAAABAQEBAQEAAAAAAAIAAAAAAA==",
+        "noisy.png": "Dg4AAAAAACoAHRhMCA0AAAANb0sgAAQHAC0AAAAnERIgAAAAKQAAOQAtAAUdAAA9BCs7AAA2AA5JAAAALgYAAAMEAAAAADAAAD1GDSgABT4QABMxAAAADxUYBgAoLQMAQS0AYB4iAAAAGQAAAFodAEwIRgAZAAAvDgAPAgBCJgAgAAAAABQAAAAgAAAAABAiAAAAHhYXOAAAAFQVIEZvcwAAAAAIm2cAAAAAOR0AAAASAAAYJk2hof//3s4iLQBU83YUVQAAJyceABAABggAAAAA1Mvzm3sOAAA3/6RnLA4AAEEAAAkIAAAAACoASf/PAXkADynG/6IYACUrGAAAAAAAACQXADYAACvQqh0AKZ+a/5kAAT8AAC8OFgAAOjgAPgwFADRL/7EGbWLC/6ErAFwAICYAABkAIwAAADcaCwAIRv+tAWn//00AFi8AAAAAGwA/MwADACwEABYAJKXq////+i8AAA4sACMKAAAAEgAAADc4HCYAADCa2///4oQAAAAAAAAmMygAAAAALQAADgAAAAAAdP//eQMABAsAHgUFABUDDgBEAAA2AAAAACIrasz/nQAAAA0AA2YADgAAAA0AGwANFRtIAAABmN3h950AAAADAAgAAAATMyVrMQAAABIAADMU3ZbX///JRgAAAAAAAAAAaAAAHAAFICAKBwAmzv/srk/aIDl3AAsYAAAEKwAAAAAiAC4EFgUAVene/i23/w0ABQEiJQAFFzcACBUAPEsAAAA5Ipn/4wAKn/8AAAoAL0gAMQAzAAYAFgANAgoAAFfP10sAcf9zAAABCCZPPAAAAAAbDiMAJkgkACjo/+wtCP/IAD8AAAAAISIIEgcRADMkAAAUNS096ubLAP/aS0MaFAAMAAcAPAYAQQAAAAAWAEIAAIjTyozX9SMAAAAAAgAvDiYAES8AAAAsABkOPAAACAAAACoHDgAAIlYLKAAaAAAWUgAHAAAhCToCQwc+EgAAEgAHNgwAFAkUAAAADBUmAAMAACABAAAAAAAjACwSBwRAAFEDDgErBxgMAA=="
+      },
+      "target_id": "seed31-val-p024-i03517-d8-o3"
+    }
+  },
+  "display_normalization": {
+    "mean": 0.1307,
+    "std": 0.3081
+  },
+  "raster_format": "base64 row-major unsigned 8-bit grayscale, width 28, height 28"
+}

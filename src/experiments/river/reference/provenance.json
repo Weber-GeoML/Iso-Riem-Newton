@@ -1,0 +1,55 @@
+{
+  "archive_manifest_sha256": {
+    "r1-r4": "8f7a50e510d4d5146354f3a17101f60706918651622e85cf5ec22e6c4bc402b1",
+    "r5": "60f59ed9a0ec0d6f960eaf291b7fdd5d8bc714e3f0e997d2082458ed8a9193bb"
+  },
+  "archived_runner_sha256": {
+    "r1-r4": "8137106702f6fc96cffbcbdb41eb13762903430b10cd91b364d0e5f9207a4c77",
+    "r5": "c4fb9898b3fb5ffd0ed65337443cf7bb42d28e8dd3f064908356eed26bdbe1cc"
+  },
+  "source_sha256": {
+    "r1-r4": {
+      "irn_experiments/__init__.py": "9698fdfe365cdbe50263fb77f01a9e69c88535fc475d68ee139d7c5439590c8a",
+      "irn_experiments/diffeomorphisms.py": "05be84c83bbd4e1d34e0d27d100cf2a260fd8c0085a915f2a2f1e98f14371859",
+      "irn_experiments/experiment.py": "7d8df2b0077197b15c95099ed271a81c756d107fbec98510668b0c5498c16159",
+      "irn_experiments/geometry.py": "6dfa586aaa7e0381dc8cc85c5b38fabd78c15590b801ba2e86ec4122932626d4",
+      "irn_experiments/inspection.py": "b9d6713cff0efb9c8ff87eb13b9a20b326639c7110b484ad2c206059a5dc8993",
+      "irn_experiments/plotting.py": "6435eeaa0f93a6b38c0ab13eea23c07164184e75eaa24803e54ca6fc499b4dfc",
+      "irn_experiments/problem.py": "6eb5ea3c1152f09ddafe54af1814a6d8cc561e0aa90f5e011690125f61c731ef",
+      "irn_experiments/river_isoexp.py": "69b7a8701aa0dc3ab0b6d33623f7b1614404377c690e1a4bb1b2ad7a6e120136",
+      "irn_experiments/solvers.py": "13f18f2a0194dc422dbcac41cdd4509214e18e48ff8c412a1ae58263ea08ea20",
+      "irn_experiments/storage.py": "ce3f5e9df150064e672baafce0e60c5b8dd33bc27f154e955d7debc930d7c193",
+      "irn_experiments/validation.py": "b3b9c8a1012b04dbbcae76231b80e0a995f9fbead7df5a75e6e31a9e439a0e7e"
+    },
+    "r5": {
+      "irn_experiments/__init__.py": "9698fdfe365cdbe50263fb77f01a9e69c88535fc475d68ee139d7c5439590c8a",
+      "irn_experiments/diffeomorphisms.py": "05be84c83bbd4e1d34e0d27d100cf2a260fd8c0085a915f2a2f1e98f14371859",
+      "irn_experiments/experiment.py": "7d8df2b0077197b15c95099ed271a81c756d107fbec98510668b0c5498c16159",
+      "irn_experiments/geometry.py": "6dfa586aaa7e0381dc8cc85c5b38fabd78c15590b801ba2e86ec4122932626d4",
+      "irn_experiments/inspection.py": "b9d6713cff0efb9c8ff87eb13b9a20b326639c7110b484ad2c206059a5dc8993",
+      "irn_experiments/plotting.py": "6435eeaa0f93a6b38c0ab13eea23c07164184e75eaa24803e54ca6fc499b4dfc",
+      "irn_experiments/problem.py": "6eb5ea3c1152f09ddafe54af1814a6d8cc561e0aa90f5e011690125f61c731ef",
+      "irn_experiments/river_isoexp.py": "69b7a8701aa0dc3ab0b6d33623f7b1614404377c690e1a4bb1b2ad7a6e120136",
+      "irn_experiments/solvers.py": "e217fcfb980b8c5ab9ffe4107e6abb2a61ffaad03fe336c275720ab69b41cbab",
+      "irn_experiments/storage.py": "ce3f5e9df150064e672baafce0e60c5b8dd33bc27f154e955d7debc930d7c193",
+      "irn_experiments/validation.py": "b3b9c8a1012b04dbbcae76231b80e0a995f9fbead7df5a75e6e31a9e439a0e7e",
+      "irn_experiments/river_publication.py": "29d0e5bd958f6a5405f6c9787e0348e6a6b7300a11ad3ed4723d441a08a67464"
+    }
+  },
+  "figure_and_csv_sha256": {
+    "r5a_outcome_map.png": "b7af5a1f5f3194f0911f340f0e772763c5c2d55f2944919a9ea8bacccf739c62",
+    "r5a_central_intervals.png": "e19feb7cced564376b1e67067d121df16c85e2a263d92009384800ba8410cf66",
+    "r5b_outcome_map.png": "7fa880c2e61e4541d8e2ac9f2d88ea6ba0c2d1a46c70d9cb86f8e2575dac64b7",
+    "r5b_central_intervals.png": "1fc9f94598081bc36d72a7129841acda802fa002d3debb9065e47647ea34e660",
+    "central_intervals.csv": "0091edf3c46a438541c44773fbded0fc1e2114a971197067cc307adc0e5465f7",
+    "main_counts.csv": "72845fb66b20dcd417e03e14389d9743405927a9fb5b6526c08db40a35935a28"
+  },
+  "record_bundle_sha256": {
+    "r1-r4": "9d733009d83449bb10190001fe01792ea0869284962ea10c420c9e5c5f91594a",
+    "r5": "6b286ea52b09a6c804eaecf943329ab7034c1e9453bbfa55923f2a0e542d3124"
+  },
+  "paired_cases": {
+    "r1-r4": 655,
+    "r5": 6633
+  }
+}

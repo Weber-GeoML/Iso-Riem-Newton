@@ -1,0 +1,15 @@
+{
+  "verified_cpu_brand": "Apple M5",
+  "physical_cpu_count": 10,
+  "logical_cpu_count": 10,
+  "memory_bytes": 17179869184,
+  "machine": "arm64",
+  "platform": "macOS-26.5.2-arm64-arm-64bit-Mach-O",
+  "verified_power_source": "AC Power",
+  "battery_percent_at_preflight": 99,
+  "verification": "read-only sysctl and pmset; no active numerical process found by ps at preflight; no global hardware/power settings changed",
+  "scientific_device": "cpu",
+  "torch_intraop_threads": 1,
+  "torch_interop_threads": 1,
+  "exclusive_hardware_claim": false
+}

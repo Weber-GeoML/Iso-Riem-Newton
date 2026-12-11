@@ -1,0 +1,206 @@
+{
+  "descent_refinement": {
+    "source_run_fingerprint": "7286869d1b2d4c0ec48ddf8bb6b017dd980bb1aeee8ca8d6cd3ddd9901a45a78",
+    "stored_pdf": {
+      "source": "matched30_v2_shared3_20261027_01/final/full_three_pipeline_report.pdf",
+      "sha256": "e3b1636a700aa7826426b291591298f8ca4777aecfcfac935a69e6a9b8bf4cbb"
+    },
+    "pdf_source_qa": {
+      "source": "matched30_v2_shared3_20261027_01/final/report_verification.json",
+      "sha256": "1abbd1b6850ed82500617728f475d6f0b15190fac4b9b965eeacca1d97459dfd"
+    },
+    "source_summary": {
+      "source": "matched30_v2_shared3_20261027_01/final/summary.json",
+      "sha256": "14ef0dc18df58c1e418e3885dc7f532c19232ba50653c53cc4006ad19c2a661e"
+    },
+    "source_configuration_identity": {
+      "source": "matched30_v2_shared3_20261027_01/run_spec.json",
+      "sha256": "9f2740f4673601c46fe6efd272cae4288bddaf967e07e25dd955623510bb0008"
+    },
+    "scalar_release_input": {
+      "source": "src/experiments/mnist/descent_refinement/data/matched-results.json",
+      "sha256": "72b951d3dcbfe4e60aed927b222a868cf54e53dc02e1b87313c644d084ee994d"
+    },
+    "independent_rmse_reference": {
+      "source": "paper_comparison_20261028/quality/quality_per_target.csv",
+      "sha256": "c67523a9f3358077e0ae73cbf32ebc67c209b0e04cc7f71c2d078c428b127ebb",
+      "maximum_absolute_difference": 1.7763568394002505e-15
+    },
+    "pdf_page_count": 31,
+    "scalar_outcomes": 90,
+    "paper_case_pages": {
+      "5": {
+        "target_id": "seed31-val-p003-i33433-d1-o2",
+        "pdf_page": 6,
+        "paper_label": "fig:mnist-digit-one"
+      },
+      "27": {
+        "target_id": "seed31-val-p024-i03517-d8-o3",
+        "pdf_page": 28,
+        "paper_label": "fig:mnist-digit-eight"
+      },
+      "3": {
+        "target_id": "seed31-val-p050-i41126-d0-o3",
+        "pdf_page": 4,
+        "paper_label": "fig:mnist-capped-digit-zero"
+      }
+    }
+  },
+  "matched_start_timing": {
+    "sources": {
+      "SUMMARY.json": {
+        "source": "paired_switch_benchmark_20261111/ird_only_run_02/SUMMARY.json",
+        "sha256": "f4a5726b536a815e395856a841a0d4cfa9d33d436123ea5dfe1b34f0687cc8a4"
+      },
+      "per_image.csv": {
+        "source": "paired_switch_benchmark_20261111/ird_only_run_02/per_image.csv",
+        "sha256": "cc85aea6cc9f26a1f23c9936844f3ae867bf3126bd54199d447dbcccba95dd21"
+      },
+      "equal_time_with_missingness.csv": {
+        "source": "paired_switch_benchmark_20261111/ird_only_run_02/equal_time_with_missingness.csv",
+        "sha256": "256331bd6b104d0a4db2a47e0b98fa4d8180bcbbb474898c94a8e4568b716045"
+      },
+      "artifact_index": {
+        "source": "paired_switch_benchmark_20261111/ird_only_run_02/DELIVERABLE_SHA256.json",
+        "sha256": "5a6f4f265322e86aa64060a2f837e90196e2ba4a20279fcc7a85004608e171ca"
+      }
+    },
+    "matched_cases": 30,
+    "cutoff_seconds": 1200,
+    "counts": {
+      "ird_timed_out": 30,
+      "irn_success": 22,
+      "irn_original_success": 23,
+      "irn_unobserved": 8,
+      "irn_original_cap": 7
+    }
+  },
+  "case_5_pdf_to_manuscript_rasters": {
+    "clean.png": {
+      "pdf_page": 6,
+      "pdf_image_object": 31,
+      "pdf_comparison_mode": "L",
+      "pdf_comparison_size": [
+        28,
+        28
+      ],
+      "paper_png": "mnist_figures/digit1/clean.png",
+      "paper_png_sha256": "ba08b08f024f1dbf6b78acb6c71c5a229db25a2d4a1fc7d6361130c350e2f0fd",
+      "paper_png_mode": "L",
+      "paper_png_size": [
+        560,
+        560
+      ],
+      "different_rgb_pixels": 0,
+      "comparison": "Nearest-neighbor upsample of PDF native raster"
+    },
+    "noisy.png": {
+      "pdf_page": 6,
+      "pdf_image_object": 32,
+      "pdf_comparison_mode": "L",
+      "pdf_comparison_size": [
+        28,
+        28
+      ],
+      "paper_png": "mnist_figures/digit1/noisy.png",
+      "paper_png_sha256": "3231fade9accabbb41e71890e0b4268c73b5808a02af2a2394db0040f012aa7c",
+      "paper_png_mode": "L",
+      "paper_png_size": [
+        560,
+        560
+      ],
+      "different_rgb_pixels": 0,
+      "comparison": "Nearest-neighbor upsample of PDF native raster"
+    },
+    "baseline.png": {
+      "pdf_page": 6,
+      "pdf_image_object": 33,
+      "pdf_comparison_mode": "L",
+      "pdf_comparison_size": [
+        28,
+        28
+      ],
+      "paper_png": "mnist_figures/digit1/baseline.png",
+      "paper_png_sha256": "4316ec86c9173620ee693be2b6c72e467aa22c8a309c5e41228197dde9c72f55",
+      "paper_png_mode": "L",
+      "paper_png_size": [
+        560,
+        560
+      ],
+      "different_rgb_pixels": 0,
+      "comparison": "Nearest-neighbor upsample of PDF native raster"
+    },
+    "iso-irn.png": {
+      "pdf_page": 6,
+      "pdf_image_object": 34,
+      "pdf_comparison_mode": "L",
+      "pdf_comparison_size": [
+        28,
+        28
+      ],
+      "paper_png": "mnist_figures/digit1/iso-irn.png",
+      "paper_png_sha256": "a1d35624d82a4ef7b1f667b2bcbb95705055d205341bbc74f528db3e7908ab7f",
+      "paper_png_mode": "L",
+      "paper_png_size": [
+        560,
+        560
+      ],
+      "different_rgb_pixels": 0,
+      "comparison": "Nearest-neighbor upsample of PDF native raster"
+    },
+    "exp-irn.png": {
+      "pdf_page": 6,
+      "pdf_image_object": 34,
+      "pdf_comparison_mode": "L",
+      "pdf_comparison_size": [
+        28,
+        28
+      ],
+      "paper_png": "mnist_figures/digit1/exp-irn.png",
+      "paper_png_sha256": "a1d35624d82a4ef7b1f667b2bcbb95705055d205341bbc74f528db3e7908ab7f",
+      "paper_png_mode": "L",
+      "paper_png_size": [
+        560,
+        560
+      ],
+      "different_rgb_pixels": 0,
+      "comparison": "Nearest-neighbor upsample of PDF native raster"
+    },
+    "full-history.png": {
+      "pdf_page": 6,
+      "pdf_image_object": 35,
+      "pdf_comparison_mode": "RGB",
+      "pdf_comparison_size": [
+        1017,
+        500
+      ],
+      "paper_png": "mnist_figures/digit1/full-history.png",
+      "paper_png_sha256": "fc40c3c373630d59b7e1d35196f070f8e95682edf7648b0180811ca42356a79d",
+      "paper_png_mode": "RGBA",
+      "paper_png_size": [
+        1017,
+        500
+      ],
+      "different_rgb_pixels": 0,
+      "comparison": "Crop of PDF embedded RGB history raster, comparison ignoring opaque alpha"
+    },
+    "newton-refinement.png": {
+      "pdf_page": 6,
+      "pdf_image_object": 35,
+      "pdf_comparison_mode": "RGB",
+      "pdf_comparison_size": [
+        1017,
+        500
+      ],
+      "paper_png": "mnist_figures/digit1/newton-refinement.png",
+      "paper_png_sha256": "0665a72706b7e76f2f1cc57b4517f7d08322c2f1b6c32df89d59a09d8d96f478",
+      "paper_png_mode": "RGBA",
+      "paper_png_size": [
+        1017,
+        500
+      ],
+      "different_rgb_pixels": 0,
+      "comparison": "Crop of PDF embedded RGB history raster, comparison ignoring opaque alpha"
+    }
+  }
+}
